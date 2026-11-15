@@ -36,12 +36,13 @@ destination, and an enlarged bill shrank back at the slightest mouse move.
   when the mouse leaves it.
 - **One checker, several dice.** A selected checker also shows ghosts where it
   gets with two dice or more (a 6-5: 11 pips), each die shown on the ghost; one
-  click plays them all. With two ways there, the one hitting nothing on the way.
+  click plays them all, and the checker hops point by point, one die at a time. With two ways there, the one hitting nothing on the way.
 - **Stacks you can play from glow** faintly while nothing is selected, and the
   hand reaches over whatever a click would play.
-- **The turn ends by itself** a moment after your last move (0.8 s; 1.5 s when
-  you can't move at all), unless you undo, use a consumable or still have extra
-  pips to play. It can be turned off in the debug menu's settings.
+- **You ring the bell** to end your turn. As a setting (off by default), the
+  turn can end by itself a moment after your last move (0.8 s; 1.5 s when you
+  can't move at all), unless you undo, use a consumable or still have extra
+  pips to play.
 - **Shortcuts.** A double click on a stack that can bear off bears its top
   checker off. Z (or Ctrl+Z) undoes the last move. Space or Enter ends a
   finished turn. Esc drops the selection before it pauses.
