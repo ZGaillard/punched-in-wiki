@@ -53,12 +53,11 @@ destination, and an enlarged bill shrank back at the slightest mouse move.
 - **Drag and drop**, as well as clicking: drag a selected stack's top bill (or
   the group) onto a ghost or a point; dropped elsewhere it goes back.
 - **Shift+Z** takes back the whole turn.
-- **The last turn stays on the board.** Each checker the other side moved
-  (and any of yours it hit) shows a dashed outline where it stood and a dotted
-  arc to where it is, until you move.
 
 ## Alternatives considered
 
+- Trails of the other side's last turn (an outline where each moved checker
+  stood, a dotted arc to it): tried, and removed; the user didn't like them.
 - Selecting more with shift+click, or by clicking until a wrap-around drops them all.
 - Ghosts for each selected checker moving one die only, or moving one by one.
 - Bills still enlarging while a checker is selected (tried first; it got in the
