@@ -45,6 +45,14 @@ destination, and an enlarged bill shrank back at the slightest mouse move.
 - **Shortcuts.** A double click on a stack that can bear off bears its top
   checker off. Z (or Ctrl+Z) undoes the last move. Space or Enter ends a
   finished turn. Esc drops the selection before it pauses.
+- **What a move spends and hits.** Hovering a ghost lights the dice it would
+  spend in the tray, and tilts any blot it would hit on the way; a ghost over
+  several dice that hits on the way says so.
+- **Choose a die.** Clicking a die in the tray makes the next move use it: only
+  its moves show. Clicking it again, or moving, goes back to any die.
+- **Drag and drop**, as well as clicking: drag a selected stack's top bill (or
+  the group) onto a ghost or a point; dropped elsewhere it goes back.
+- **Shift+Z** takes back the whole turn.
 - **The last turn stays on the board.** Each checker the other side moved
   (and any of yours it hit) shows a dashed outline where it stood and a dotted
   arc to where it is, until you move.
