@@ -43,7 +43,11 @@ destination, and an enlarged bill shrank back at the slightest mouse move.
   you can't move at all), unless you undo, use a consumable or still have extra
   pips to play. It can be turned off in the debug menu's settings.
 - **Shortcuts.** A double click on a stack that can bear off bears its top
-  checker off. Z (or Ctrl+Z) undoes the last move.
+  checker off. Z (or Ctrl+Z) undoes the last move. Space or Enter ends a
+  finished turn. Esc drops the selection before it pauses.
+- **The last turn stays on the board.** Each checker the other side moved
+  (and any of yours it hit) shows a dashed outline where it stood and a dotted
+  arc to where it is, until you move.
 
 ## Alternatives considered
 
