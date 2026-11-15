@@ -1,0 +1,58 @@
+---
+id: "0010"
+name: Playing a turn by hand - selection glow and moving checkers together on doubles
+date: 2026-11-15
+status: accepted
+tags: [rules, interface]
+summary: A selected checker glows and its ghosts and destination points light up in gold; on doubles you can select several checkers of one stack and move them together; while one is selected only its stack fans out and no bill enlarges; an enlarged bill stays out while the mouse is on it.
+---
+
+## Context
+
+Playing a turn felt fiddly. A selected checker only grew a little. Doubles took
+four separate select-and-click moves, even to move two checkers to the same
+point. Other stacks fanned out as the mouse crossed them on the way to a
+destination, and an enlarged bill shrank back at the slightest mouse move.
+
+## Decision
+
+- **Selection glows.** A selected checker lifts and has a warm gold halo that
+  pulses slowly.
+- **Several checkers on doubles.** When the dice left are doubles, clicking the
+  selected stack again adds its next checker to the selection (the top ones, as
+  a stack is played from the top). A right click takes the last one added back
+  off, or drops a lone selection. A ghost bill stands on each destination for
+  every selected checker, where they can all go together, each with the same
+  number of dice (two checkers on 3-3: 3 or 6 pips each, the ghost shows x2 for
+  two dice each). Clicking a ghost moves them all; one undo takes them all back.
+- **Ghosts stand out.** A ghost is drawn in the selection's gold: a dashed
+  outline and a halo pulsing with the selected bill, a big die, and on a group
+  how many checkers go there. Each destination point, and its number, lights up
+  in gold (the plate shelf when bearing off).
+- **Only the selected stack fans out.** While a checker is selected, hovering
+  other stacks no longer spreads them, and resting on a bill no longer
+  enlarges it.
+- **An enlarged bill stays while the mouse is on it**, and shrinks back only
+  when the mouse leaves it.
+- **One checker, several dice.** A selected checker also shows ghosts where it
+  gets with two dice or more (a 6-5: 11 pips), each die shown on the ghost; one
+  click plays them all. With two ways there, the one hitting nothing on the way.
+- **Stacks you can play from glow** faintly while nothing is selected, and the
+  hand reaches over whatever a click would play.
+- **The turn ends by itself** a moment after your last move (0.8 s; 1.5 s when
+  you can't move at all), unless you undo, use a consumable or still have extra
+  pips to play. It can be turned off in the debug menu's settings.
+- **Shortcuts.** A double click on a stack that can bear off bears its top
+  checker off. Z (or Ctrl+Z) undoes the last move.
+
+## Alternatives considered
+
+- Selecting more with shift+click, or by clicking until a wrap-around drops them all.
+- Ghosts for each selected checker moving one die only, or moving one by one.
+- Bills still enlarging while a checker is selected (tried first; it got in the
+  way of aiming).
+
+## Consequences
+
+- Without doubles, a second click on the selected stack still drops the selection.
+- A single selected checker still moves one die per click.
