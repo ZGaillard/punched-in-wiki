@@ -18,10 +18,12 @@ destination, and an enlarged bill shrank back at the slightest mouse move.
 
 - **Selection glows.** A selected checker lifts and has a warm gold halo that
   pulses slowly.
-- **Several checkers on doubles.** When the dice left are doubles, clicking the
-  selected stack again adds its next checker to the selection (the top ones, as
-  a stack is played from the top). A right click takes the last one added back
-  off, or drops a lone selection. A ghost bill stands on each destination for
+- **Selecting.** Clicking a stack selects its top bill; clicking a selected
+  bill again deselects (with several selected, the deepest one comes off).
+- **Several checkers on doubles.** When the dice left are doubles, clicking a
+  bill further down a stack selects it and every bill above it (a stack is
+  played from the top), when they can all move together. A right click also
+  takes the deepest one off. A ghost bill stands on each destination for
   every selected checker, where they can all go together, each with the same
   number of dice (two checkers on 3-3: 3 or 6 pips each, the ghost shows x2 for
   two dice each). Clicking a ghost moves them all; one undo takes them all back.
@@ -59,7 +61,8 @@ destination, and an enlarged bill shrank back at the slightest mouse move.
 
 - Trails of the other side's last turn (an outline where each moved checker
   stood, a dotted arc to it): tried, and removed; the user didn't like them.
-- Selecting more with shift+click, or by clicking until a wrap-around drops them all.
+- Selecting more with shift+click, or by clicking the top bill again (tried
+  first, with a right click to take one off: not intuitive).
 - Ghosts for each selected checker moving one die only, or moving one by one.
 - Bills still enlarging while a checker is selected (tried first; it got in the
   way of aiming).
