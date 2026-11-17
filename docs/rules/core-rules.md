@@ -18,8 +18,7 @@ run, see [Run structure](run-structure.md).
   mirror image. The player's checkers have a fixed colour, and enemy checkers
   are tinted by biome. See [decision 0005](../decisions/0005-board-orientation.md).
 - **Placement:** almost every game uses the standard backgammon starting
-  setup. Exceptions are listed on each [biome page](../biomes/index.md) (e.g.
-  The Shark's *Table stealer*).
+  setup. Exceptions are listed on each [biome page](../biomes/index.md).
 
 ## Enemies
 
@@ -44,7 +43,7 @@ run, see [Run structure](run-structure.md).
   [staff meal](../characters/the-saint-bernard.md) at the end of each day.
 - Each enemy checker that is borne off removes **1 HP**. Some special checkers deal
   more (e.g. The Shark's
-  [Feeding frenzy](../biomes/shark.md#special-checkers) checkers: 2 HP).
+  [Surf and turf](../biomes/shark.md#special-checkers) checkers: 2 HP).
 - The run is lost when the player's HP reaches 0.
 
 ## Hit & the bar

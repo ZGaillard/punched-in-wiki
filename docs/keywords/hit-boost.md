@@ -10,7 +10,7 @@ The enemy gets a boost when it hits one of your checkers.
 
 ## Used by
 
-- [The Shark](../biomes/shark.md): *Blood in the water* gives him a free extra 1-pip move each time he hits one of your checkers.
+- [The Shark](../biomes/shark.md): *Surf and turf* costs you 2 HP per hit, *Shark sushi* sends all your blots to the bar, *Fish 'n' chips* rolls him a die to move again.
 
 ## Notes
 

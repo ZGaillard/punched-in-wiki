@@ -12,8 +12,7 @@ Buff only.
 
 ## Abilities
 
-- **Deflated:** if it moved last turn, it can be hit like any blot.
-- **Puffed up:** if it didn't, hitting it sends your hitting checker to the bar too.
+- **Fugu soup** (Poisonous): hitting it sends your hitting checker to the bar too, always.
 
 Full rules on the [biome page](../biomes/shark.md#minion-2-pufferfish).
 

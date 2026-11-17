@@ -22,9 +22,9 @@ is the detailed, up-to-date list.
   minions ([Sardine](../characters/sardine.md),
   [Pufferfish](../characters/pufferfish.md),
   [Pelican](../characters/pelican.md)) have their special checkers, and the
-  biome rule Riptide applies. [The Shark](../characters/the-shark.md) has Blood
-  in the water and Feeding frenzy (Shark bite and Table stealer wait for the
-  menu), and steps into the second regular game. The enemies come out from
+  biome rule Riptide applies. [The Shark](../characters/the-shark.md) has his
+  three dishes (Surf and turf, Shark sushi, Fish 'n' chips), and steps into the
+  second regular game. Your menu items are Salad, Fries and Tacos. The enemies come out from
   behind the pass as their checkers move. The other biomes have names only.
 - **Items**: the [19 implemented consumables](../consumables/index.md) work.
   Relics are placeholders with no effect.

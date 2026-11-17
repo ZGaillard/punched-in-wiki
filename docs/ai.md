@@ -65,10 +65,10 @@ well in any biome it appears in.
 
 | Effect | Hint |
 |---|---|
-| Puffed up (Pufferfish) | a still Pufferfish is bait: keep it still; its blot is less at risk |
-| School speed (Sardine) | Sardines sharing a point are worth more |
+| Fugu soup (Pufferfish) | its blot is less at risk: hitting it is a trade |
+| Sardine toast (Sardine) | Sardine toasts sharing a point are worth more |
 | Eaten alone (Sardine) | a Sardine you hit is a loss, and a Sardine blot risks the whole checker |
-| Numbness (Pelican) | your checker in its pouch is worth extra |
+| Fish 'n' chips (the Shark) | the free die comes mid-turn, so the turn's search can't plan it; once rolled, he plays it if it improves his position |
 | Riptide (biome rule) | none: it acts after your turn, and the AI sees where your blots drifted |
 
 An effect without a hint is still obeyed. The AI just doesn't plan for it.

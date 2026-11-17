@@ -12,7 +12,7 @@ TBD
 
 ## Abilities
 
-- **Numbness:** a checker it hits is frozen in its pouch for 1 turn before going to the bar.
+- **Caught fish:** when it hits, it goes on to the next point ahead where its side has a checker.
 
 Full rules on the [biome page](../biomes/shark.md#minion-3-pelican).
 

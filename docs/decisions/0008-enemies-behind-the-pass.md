@@ -29,6 +29,10 @@ checkers they were. The art for the Shark and the Sardines is drawn.
 - **Slower play.** The enemy's moves and Riptide's drift play slowly
   enough to follow.
 - A character whose art isn't drawn yet comes as a card with its name.
+- **Poses (2026-11-16).** When their ability works, the Pufferfish puffs up
+  (a hit on its Fugu soup checker sends the hitter to the bar) and the
+  Pelican eats (one of its Caught fish hits), for a second, then back.
+  If it wasn't behind the pass, it comes in to show it, then goes.
 
 ## Alternatives considered
 
@@ -40,4 +44,5 @@ checkers they were. The art for the Shark and the Sardines is drawn.
 
 - Each boss needs lines; the Shark's are placeholders for now. The game
   keeps them in `data/dialog.cfg`.
-- The Pufferfish and Pelican need art, then every other biome's characters.
+- The Shark biome is all drawn (2026-11-16); every other biome's characters
+  need art.

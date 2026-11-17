@@ -15,23 +15,27 @@ The biome tied to **The Shark**. This page collects everything about the biome: 
 - **Animals:** marine animals.
 - **Role:** the servers. Aggressive; they punish your blots.
 - **Keyword:** [hit boost](../keywords/hit-boost.md), the enemy gets a boost from hitting your checkers.
-- **Dishes:** plain checkers are burgers. Each special checker has its own
-  dish: Sardine *Sardines on toast*, Pufferfish *Fugu*, Pelican *Catch of the
-  day*, the Shark's Feeding frenzy *Surf and turf* and Shark bite *Shark sushi*.
+- **Dishes:** plain checkers are burgers. Each special checker is a dish, and
+  the dish is its effect: Sardine *Sardine toast*, Pufferfish *Fugu soup*,
+  Pelican *Caught fish*, and the Shark's *Surf and turf*, *Shark sushi* and
+  *Fish 'n' chips* (2026-11-16, from the user's notes; they replace School
+  speed, Puffed up, Numbness, Blood in the water, Feeding frenzy, Shark bite
+  and Table stealer).
 
 ### Biome rule: Riptide
 
 Applies in every game of the biome.
 
-- At the end of each of **your** turns (not the enemy's), your blots drift
-  backward by random pips: **1 on day 1, 2 on day 2, 3 on day 3**, spread over
-  the same or different blots. The pips are handed out one at a time, each to
-  a random blot; a pip given to a blot that can't drift is lost.
-- Only your blots are affected, never the enemy's.
-- A drifting blot is stopped by any point the enemy occupies (1 or more
-  checkers): it stops just before it. It never hits.
-- A blot stops at the edge of the board: it never drifts past your starting
-  point.
+- At the end of each of **your** turns (not the enemy's), a wave sweeps some
+  of your checkers back 1 pip: **1 checker on day 1, 2 on day 2, 3 on day 3**,
+  one at a time.
+- Each time, it picks a random point where you have **2 or more** checkers and
+  sweeps its **top** checker. Your blots are never swept, nor the enemy's
+  checkers.
+- A point whose checker can't go back is not picked, so another one is: the
+  point behind holds any enemy checker (it never hits), or it is at the edge
+  of the board. With no point left to pick, the rest is lost.
+- (Changed 2026-11-16: it used to make your blots drift.)
 
 ## Boss: *The Shark*
 
@@ -43,26 +47,23 @@ The classic aggressive server who steals tables.
 
 ### Special checkers
 
-- **Blood in the water** (ability): every time he hits one of your checkers,
-  he gets a free extra 1-pip move.
-- **Feeding frenzy checkers:** cost you **2 HP** when borne off instead of 1.
-- **Shark bite checkers** (separate from Feeding frenzy): when one hits your
-  checker, that checker loses its menu effect for the rest of the game.
-- **Table stealer** (ability, boss game only, not when he shows up in the second
-  regular game): on the first turn, he takes your rarest checker and places it on the
-  furthest point from his home board. It plays for him, keeping its menu
-  effect.
+Special checkers: **3 / 4 / 5 of each dish** by day (9 / 12 / 15).
 
-| Day | Feeding frenzy | Shark bite | Total special |
-|-----|----------------|------------|---------------|
-| 1   | 2              | 2          | 4             |
-| 2   | 4              | 4          | 8             |
-| 3   | 8              | 7          | 15 (all)      |
+- **Surf and turf:** borne off, it costs you **2 HP** instead of 1, and every
+  time it hits one of your checkers, you lose **2 HP**.
+- **Shark sushi:** when it hits, **all** your other blots go to the bar too.
+- **Fish 'n' chips:** when it hits, he rolls one more die and may move that
+  same checker again with it. Optional; a hit with it earns another.
+
+| Day | Surf and turf | Shark sushi | Fish 'n' chips | Total special |
+|-----|---------------|-------------|----------------|---------------|
+| 1   | 3             | 3           | 3              | 9             |
+| 2   | 4             | 4           | 4              | 12            |
+| 3   | 5             | 5           | 5              | 15 (all)      |
 
 ### Placement rule
 
-Standard backgammon starting setup, except for *Table stealer*, which moves
-your rarest checker on the first turn.
+Standard backgammon starting setup.
 
 ### Behaviour / AI notes
 
@@ -80,11 +81,11 @@ Strong in a group, weak alone.
 
 ### Special checkers
 
-Special checkers: **2 / 3 / 4** by day.
+Special checkers: **3 / 4 / 5** by day.
 
-- **School speed** (special checkers only): when it moves from a point shared
-  with another Sardine checker (special or not), it moves 1 extra pip. The
-  extra pip is forced.
+- **Sardine toast** (special checkers only): when one moves, the other Sardine
+  toasts on its point move with it: the same move with the same die, landing
+  together (or borne off together). A plain Sardine moving doesn't take them.
 - **Eaten alone** (all 5 Sardine checkers): every Sardine you hit is removed
   from the game for good (a hit checker is always alone on its point). The
   enemy then has one checker fewer to bear off.
@@ -107,13 +108,11 @@ Buff only.
 
 ### Special checkers
 
-Special checkers: **1 / 2 / 3** by day.
+Special checkers: **3 / 4 / 5** by day.
 
-- **Deflated:** if it moved during the enemy's last turn, it can be hit like
-  any blot.
-- **Puffed up:** if it didn't move during the enemy's last turn, hitting it
-  sends your hitting checker to the bar too. It's a trade: the Pufferfish
-  is hit as usual, and both go to the bar.
+- **Fugu soup** (Poisonous): hitting it sends your hitting checker to the bar
+  too, always. It's a trade: the Pufferfish is hit as usual, and both go to
+  the bar.
 
 ### Placement rule
 
@@ -134,13 +133,11 @@ Character page: [Pelican](../characters/pelican.md).
 
 ### Special checkers
 
-Special checkers: **2 / 3 / 4** by day.
+Special checkers: **3 / 4 / 5** by day.
 
-- **Numbness:** when a special Pelican hits one of your checkers, that checker
-  is caught in its pouch and frozen for 1 turn before going to the bar.
-  While it is in the pouch, it is not on the bar: you play your other
-  checkers freely. On your next turn it lands on the bar and must re-enter
-  first, as usual.
+- **Caught fish:** when it hits one of your checkers, it goes on to the next
+  safe point ahead: the next point where its side already has a checker. With
+  none ahead, it stays where it hit.
 
 ### Placement rule
 
@@ -155,16 +152,16 @@ Shares the minions' single AI (see [Game notes](#game-notes)).
 The three minions share one AI and play as a single player: one enemy turn,
 one roll. Their style, **Shark minions**, values hitting your checkers ×1.8
 and minds its own blots only half as much: they hunt your blots and leave
-their own. Each minion's special checkers bring their hints (a still
-Pufferfish is bait, Sardines stick together, a Pelican hit is worth more). See
+their own. Each minion's special checkers bring their hints (a Fugu soup blot
+is less at risk, Sardine toasts stick together, a lost Sardine counts against). See
 [Enemy AI](../ai.md). Each minion owns 5 of the enemy's 15 checkers and only provides its
 special checkers and their effects.
 
 | Day | Sardine | Pufferfish | Pelican | Regular game 1 | Regular game 2 (+ Shark) | Boss game |
 |-----|---------|------------|---------|-----------|---------------------|-------|
-| 1   | 2       | 1          | 2       | 5         | 6                   | 4     |
-| 2   | 3       | 2          | 3       | 8         | 10                  | 8     |
-| 3   | 4       | 3          | 4       | 11        | 14                  | 15    |
+| 1   | 3       | 3          | 3       | 9         | 9 (+1 plain Shark)  | 9     |
+| 2   | 4       | 4          | 4       | 12        | 12 (+2 plain Shark) | 12    |
+| 3   | 5       | 5          | 5       | 15        | 15 (no plain left)  | 15    |
 
 ### Regular game 1
 
@@ -173,14 +170,14 @@ The three minions only; no Shark checkers.
 ### Regular game 2
 
 The Shark shows up early: he replaces **1 / 2 / 3** (by day) of his minions'
-non-special checkers with his own, **Shark bite only** (Feeding frenzy is saved
-for the boss game). Minions keep the same number of special checkers as in
-regular game 1. *Table stealer* doesn't apply.
+non-special checkers with his own plain ones. Minions keep the same number of
+special checkers as in regular game 1. On day 3 every minion checker is
+special, so he has none to take over.
 
 ### Boss game
 
-The boss game against The Shark: all four of his abilities apply, with the
-special checker counts above.
+The boss game against The Shark: his three dishes, with the special checker
+counts above.
 
 ## Design notes
 
