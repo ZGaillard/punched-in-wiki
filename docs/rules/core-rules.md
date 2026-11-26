@@ -46,6 +46,16 @@ run, see [Run structure](run-structure.md).
   [Surf and turf](../biomes/shark.md#special-checkers) checkers: 2 HP).
 - The run is lost when the player's HP reaches 0.
 
+## Playing the dice
+
+- The dice can be played **in any order**, each by any checker it can move.
+- Unlike classic backgammon, there is **no "play as many dice as possible"
+  rule**: a move that leaves another die with nothing to play is allowed, and
+  that die is lost. Nor must a lone playable die be the higher one. See
+  [decision 0011](../decisions/0011-dice-in-any-order.md).
+- A die that can be played must still be played: the turn ends when no die
+  left can move anything.
+
 ## Hit & the bar
 
 Hitting a lone enemy checker (a **blot**) **hits** it: it goes to the
