@@ -15,13 +15,19 @@ of suggestions (2026-12-15).
 
 ## Decision
 
-- **Big banner** mid-screen for rare, big moments: a biome rule acting
-  (Riptide, before its drift, which is slower), Shark sushi, a boss game or the
-  final starting (the boss's name).
+- **Big banner** mid-screen for rare, big moments: Shark sushi, a boss game or
+  the final starting (the boss's name).
 - **Stamps** for every other effect: a word stamped over the checker when it
   acts ("POISONOUS!", "EATEN!", "BOUNCE!", "CAUGHT FISH!", "FREE MOVE!",
-  "BACK IN!", "SARDINE TOAST!"), then gone. The enemy waits for it before its
-  next move.
+  "BACK IN!", "SARDINE TOAST!"), then gone. Riptide too: "RIPTIDE!" on each
+  checker it sweeps, before its slow drift (changed 2026-12-15; it was a
+  banner).
+- **One thing after another:** effects play in the order they acted, each
+  waiting for the last. An enemy's effect brings its owner behind the pass,
+  who may say a line while the stamp shows (a Sardine eaten: "EATEN!" and the
+  Sardine talking, then it sinks). A double played in one click stops at each
+  landing where an effect acted, and moves on once it is over. Nothing else
+  plays, and you can't play, until it is done.
 - **Taught the first time:** the first time each effect is ever seen, a panel
   beside its stamp explains it (its [keyword](../keywords/index.md), else its
   text), and it stays longer.
@@ -29,8 +35,8 @@ of suggestions (2026-12-15).
   arrows until you play.
 - **A free move has its die:** an extra die marked FREE in the tray.
 - **Settings** on the pause ticket, kept between sessions: the speed (slow,
-  normal, fast) and the banners (on, or off: Shark sushi becomes a stamp, Riptide
-  and the boss get none).
+  normal, fast) and the banners (on, or off: Shark sushi becomes a stamp, the
+  boss gets none).
 
 ## Alternatives considered
 
