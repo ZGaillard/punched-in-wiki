@@ -16,8 +16,8 @@ is the detailed, up-to-date list.
   read it.
 - **The run**: three days of two regular games and a boss game, then the final;
   coins for every checker you bear off; the consumable shop after every game
-  and the relic shop after a boss game. You have HP: each enemy checker borne
-  off costs some, and the run is lost at 0.
+  and the relic shop after a boss game. There is no HP: losing a game ends the
+  run.
 - **Enemies**: each checker belongs to the day's minions or boss. The Shark's
   minions ([Sardine](../characters/sardine.md),
   [Pufferfish](../characters/pufferfish.md),

@@ -39,7 +39,7 @@ See [decision 0004](../decisions/0004-run-order.md).
        [consumable shop](../shops.md#consumable-shop).
     2. **Regular game 2**, then menu item choice, then the consumable shop.
     3. **The boss game**, then the relic shop.
-    4. **Staff meal:** heal to full HP.
+    4. **Staff meal:** no effect for now ([decision 0012](../decisions/0012-no-hp.md)).
 2. **Second biome** (Friday): same as the first.
 3. **Third biome** (Saturday): same as the first.
 4. **Final boss:** [The Pig](../final-boss.md). The run ends after it: no shop.
@@ -74,7 +74,7 @@ Enemies get stronger each day: see
 | **Menu item choice** | Pick 1 of 3 menu items, swapped into the menu. See [Drafting & curses](drafting-and-curses.md). | Before the run, after each regular game | — |
 | **[Consumable shop](../shops.md#consumable-shop)** | Buy consumables with coins. | After each regular game | [The Elephant](../characters/the-elephant.md) |
 | **[Relic shop](../shops.md#relic-shop)** | Buy a relic with coins. | Before the run, after each boss game | [The Octopus](../characters/the-octopus.md) |
-| **[Staff meal](../shops.md#staff-meal)** | Heal to full HP. | End of each day, after the relic shop | [The Saint Bernard](../characters/the-saint-bernard.md) |
+| **[Staff meal](../shops.md#staff-meal)** | No effect for now. | End of each day, after the relic shop | [The Saint Bernard](../characters/the-saint-bernard.md) |
 | **[Pause](../shops.md#pause)** | The pause menu. | Any time | — |
 
 There is no menu item choice and no consumable shop after a boss game.

@@ -7,8 +7,7 @@ their special checkers well is each checker's **hint**.
 !!! info "Current build"
     Built in Godot for the Shark biome: the base AI, the Shark's minion and boss
     styles, and the hints of his minions' checkers. Every enemy looks one turn
-    ahead. The AI takes your last HP when
-    it can and bears off its costliest checkers first. The numbers are untuned.
+    ahead. In a race it bears off the most it can. The numbers are untuned.
     Code: the Godot project's `docs/reference/ai.md`.
 
 ## Goals
@@ -68,7 +67,7 @@ well in any biome it appears in.
 | Fugu soup (Pufferfish) | its blot is less at risk: hitting it is a trade |
 | Sardine toast (Sardine) | Sardine toasts sharing a point are worth more |
 | Eaten alone (Sardine) | a Sardine you hit is a loss, and a Sardine blot risks the whole checker |
-| Fish 'n' chips (the Shark) | the free die comes mid-turn, so the turn's search can't plan it; once rolled, he plays it if it improves his position |
+| Surf and turf, Fish 'n' chips (the Shark) | the free move comes mid-turn, so the turn's search can't plan it; once earned, he plays it if it improves his position |
 | Riptide (biome rule) | none: it acts after your turn, and the AI sees where your blots drifted |
 
 An effect without a hint is still obeyed. The AI just doesn't plan for it.

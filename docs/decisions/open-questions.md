@@ -5,11 +5,11 @@ answered, record it as a [decision](index.md) and remove it from this list.
 
 ## Rules
 
-### Exact damage values and HP { #damage-and-hp }
+### What the staff meal does { #staff-meal }
 
-A draft exists (30 HP per day, raised from 15 on 2026-11-11 after simulated runs; 1 HP per borne off enemy checker, restored by the
-staff meal). It still needs playtesting. See
-[Core rules](../rules/core-rules.md#damage-hp).
+It healed the player to full HP; with HP removed
+([decision 0012](0012-no-hp.md)) it has no effect. Keep it with a new effect,
+or drop the stop? See [Shops & breaks](../shops.md#staff-meal).
 
 ### Drafting and cursed items
 

@@ -2,7 +2,7 @@
 name: The Saint Bernard
 category: npc
 status: idea
-summary: Cooks the staff meal, which heals the player to full HP.
+summary: Cooks the staff meal at the end of each day; it has no effect since HP was removed.
 ---
 
 ## Description
@@ -13,10 +13,11 @@ He finds the player when they're wrecked and feeds them back on their feet.
 
 ## Abilities
 
-**Staff meal:** heals the player to full HP at the end of each day.
+**Staff meal:** no effect for now. It healed the player to full HP until HP
+was removed ([decision 0012](../decisions/0012-no-hp.md)). See
+[open questions](../decisions/open-questions.md#staff-meal).
 
 ## Design notes
 
 - The staff meal comes at the end of each day, after the relic shop (see
-  [Order of a run](../rules/run-structure.md#order-of-a-run)). It is the
-  daily HP reset: the player starts every day, and the final boss, at full HP.
+  [Order of a run](../rules/run-structure.md#order-of-a-run)).

@@ -49,11 +49,12 @@ The classic aggressive server who steals tables.
 
 Special checkers: **3 / 4 / 5 of each dish** by day (9 / 12 / 15).
 
-- **Surf and turf:** borne off, it costs you **2 HP** instead of 1, and every
-  time it hits one of your checkers, you lose **2 HP**.
-- **Shark sushi:** when it hits, **all** your other blots go to the bar too.
-- **Fish 'n' chips:** when it hits, he rolls one more die and may move that
-  same checker again with it. Optional; a hit with it earns another.
+- **Surf and turf:** when he moves it with a die of a **double**, it may move
+  once more by the same number, free. Once a turn.
+- **Shark sushi:** when it hits, **all** your other blots are hit too: each
+  goes to the bar, and its own effects apply (a Salad enters again).
+- **Fish 'n' chips:** when it hits, it may move again by the **same number**.
+  Optional; each hit earns another.
 
 | Day | Surf and turf | Shark sushi | Fish 'n' chips | Total special |
 |-----|---------------|-------------|----------------|---------------|
@@ -178,6 +179,23 @@ special, so he has none to take over.
 
 The boss game against The Shark: his three dishes, with the special checker
 counts above.
+
+## Bill texts
+
+What each special checker's bill says in the game. The words in bold are
+[keywords](../keywords/index.md), explained on a panel beside the bill
+([decision 0013](../decisions/0013-keywords.md)).
+
+| Checker | Text on the bill |
+|---|---|
+| Sardine toast | Sardine toasts on the same point move together. |
+| Eaten alone (every Sardine) | When **hit**, it is **eaten**. |
+| Fugu soup | **Poisonous.** |
+| Caught fish | After it **hits**, it hops ahead to its side's next checker. |
+| Surf and turf | Moved with a **double**, it earns a **free move**. Once a turn. |
+| Shark sushi | When it **hits**, all your other **blots** are hit too. |
+| Fish 'n' chips | Each time it **hits**, it earns a **free move**. |
+| Riptide | After your turn, 1 of your checkers slides back 1 **pip**, from the top of a random **stack** (2 on day 2, 3 on day 3). |
 
 ## Design notes
 

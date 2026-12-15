@@ -1,6 +1,6 @@
 # Core rules
 
-The rules of a single game of Punched In: the board, the checkers, damage, and
+The rules of a single game of Punched In: the board, the checkers, and
 how a game is won or lost. For the words used here (checker, bar, hit,
 bear off, plate…), see the [glossary](glossary.md). For how games chain into a
 run, see [Run structure](run-structure.md).
@@ -32,20 +32,6 @@ run, see [Run structure](run-structure.md).
 - How many special checkers an enemy has grows each day. See
   [How a biome works](../biomes/index.md#how-a-biome-works).
 
-## Damage & HP
-
-!!! info "Draft"
-    The numbers in this section are `status: idea`.
-
-- The player has HP; enemies have none.
-- The player has **30 HP per day** (15 until 2026-11-11). HP carries over between the games of a
-  day and is restored to full by the
-  [staff meal](../characters/the-saint-bernard.md) at the end of each day.
-- Each enemy checker that is borne off removes **1 HP**. Some special checkers deal
-  more (e.g. The Shark's
-  [Surf and turf](../biomes/shark.md#special-checkers) checkers: 2 HP).
-- The run is lost when the player's HP reaches 0.
-
 ## Playing the dice
 
 - The dice can be played **in any order**, each by any checker it can move.
@@ -72,20 +58,18 @@ bar, and the Shark biome's
 - A borne-off checker is drawn as a **plate** on the board's shelf.
 - Each checker the player bears off earns 1 coin (see
   [Shops](../shops.md#coins)).
-- Enemy checkers deal damage to the player when they are borne off (see
-  [Damage & HP](#damage-hp)).
 
 ## Win & loss
 
 | What happens                       | Result |
 |------------------------------------|--------|
 | The player bears off all their checkers | The player wins the game, however many enemy checkers are left. |
-| The enemy bears off all 15 checkers     | The player has taken at least 15 damage that day: the run is lost. This applies to regular games and boss games alike. |
-| The player's HP reaches 0          | The run is lost. |
+| The enemy bears off all its checkers    | The player loses the game, and the run is lost. This applies to regular games and boss games alike. |
+
+There is no HP ([decision 0012](../decisions/0012-no-hp.md)): a game is only
+won or lost by bearing off.
 
 !!! info "Current build"
     The Godot build has enemies (the Shark's minions), an [AI](../ai.md)
-    that plays them, and HP as drafted below: each enemy checker borne off costs
-    1 HP as it lands, and the run ends at 0. The staff meal heals you after each
-    boss game, with no screen yet. See
+    that plays them, and the rule above: losing a game ends the run. See
     [Build](../build/index.md).

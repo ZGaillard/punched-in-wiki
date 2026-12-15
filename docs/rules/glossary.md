@@ -103,8 +103,8 @@ Relic shop
 :   Run by The Octopus, visited before the run and after each boss game.
 
 Staff meal
-:   The Saint Bernard's meal at the end of each day: heals the player to full
-    HP. See [Shops & breaks](../shops.md#staff-meal).
+:   The Saint Bernard's meal at the end of each day; no effect since HP was
+    removed. See [Shops & breaks](../shops.md#staff-meal).
 
 Pause
 :   The pause menu.

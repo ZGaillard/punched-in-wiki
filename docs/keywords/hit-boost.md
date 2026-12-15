@@ -10,7 +10,7 @@ The enemy gets a boost when it hits one of your checkers.
 
 ## Used by
 
-- [The Shark](../biomes/shark.md): *Surf and turf* costs you 2 HP per hit, *Shark sushi* sends all your blots to the bar, *Fish 'n' chips* rolls him a die to move again.
+- [The Shark](../biomes/shark.md): *Shark sushi* hits all your other blots too, *Fish 'n' chips* moves again by the same number.
 
 ## Notes
 

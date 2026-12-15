@@ -8,7 +8,7 @@ one happens, see [Order of a run](rules/run-structure.md#order-of-a-run).
 |------|--------|------|------|
 | [Consumable shop](#consumable-shop) | [The Elephant](characters/the-elephant.md) | Consumables | After each regular game |
 | [Relic shop](#relic-shop) | [The Octopus](characters/the-octopus.md) | Relics | Before the run, after each boss game |
-| [Staff meal](#staff-meal) | [The Saint Bernard](characters/the-saint-bernard.md) | Heal to full HP | End of each day |
+| [Staff meal](#staff-meal) | [The Saint Bernard](characters/the-saint-bernard.md) | No effect for now | End of each day |
 | [Pause](#pause) | — | Pause menu | Any time |
 
 ## Consumable shop
@@ -58,8 +58,9 @@ one happens, see [Order of a run](rules/run-structure.md#order-of-a-run).
 - Cooked by [The Saint Bernard](characters/the-saint-bernard.md): the meal
   the crew eats together before the next day.
 - At the end of each day, after the relic shop.
-- Heals the player to full HP, so every day and the final boss start at full
-  HP.
+- No effect for now. It healed the player to full HP until HP was removed
+  ([decision 0012](decisions/0012-no-hp.md)); what it does next is an
+  [open question](decisions/open-questions.md#staff-meal).
 
 ## Pause
 

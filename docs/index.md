@@ -18,7 +18,8 @@ characters, items and the decisions behind them.
   one **biome**: two **regular games** against its three minions, then the
   **boss game** against its boss. Then comes the final boss, **The Pig**, the
   owner.
-- You have **30 HP per day**; every enemy checker that gets borne off hurts.
+- There is no HP: if the enemy bears off all its checkers first, you lose the
+  game, and the run with it.
 - Between games you improve your **menu** (your 15 checkers), buy
   **consumables** at the consumable shop and **relics** at the relic shop, and eat the
   **staff meal** at the end of each day.
@@ -37,7 +38,7 @@ characters, items and the decisions behind them.
 
     ---
 
-    The board, checkers, enemies, HP, hits and the bar, bearing off, win and
+    The board, checkers, enemies, hits and the bar, bearing off, win and
     loss.
 
 -   :material-map-marker-path:{ .lg .middle } **[Run structure](rules/run-structure.md)**
