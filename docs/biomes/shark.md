@@ -49,12 +49,12 @@ The classic aggressive server who steals tables.
 
 Special checkers: **3 / 4 / 5 of each dish** by day (9 / 12 / 15).
 
-- **Surf and turf:** when he moves it with a die of a **double**, it may move
-  once more by the same number, free. Once a turn.
+- **Surf and turf:** when he moves it with a die of a **double**, it moves
+  once more by the same number at once, free (**Replay**). Once a turn.
 - **Shark sushi:** when it hits, **all** your other blots are hit too: each
   goes to the bar, and its own effects apply (a Salad enters again).
-- **Fish 'n' chips:** when it hits, it may move again by the **same number**.
-  Optional; each hit earns another.
+- **Fish 'n' chips:** when it hits, it moves again at once by the **same
+  number** (**Replay**, automatic); each hit earns another.
 
 | Day | Surf and turf | Shark sushi | Fish 'n' chips | Total special |
 |-----|---------------|-------------|----------------|---------------|
@@ -188,14 +188,14 @@ What each special checker's bill says in the game. The words in bold are
 
 | Checker | Text on the bill |
 |---|---|
-| Sardine toast | Sardine toasts on the same point move together. |
+| Sardine toast | **School.** When **hit**, it is **eaten**. |
 | Eaten alone (every Sardine) | When **hit**, it is **eaten**. |
 | Fugu soup | **Poisonous.** |
-| Caught fish | After it **hits**, it hops ahead to its side's next checker. |
-| Surf and turf | Moved with a **double**, it earns a **free move**. Once a turn. |
+| Caught fish | After it **hits**, it hops ahead to its next checker. |
+| Surf and turf | Moved with a **double**: **Replay**. Once a turn. |
 | Shark sushi | When it **hits**, all your other **blots** are hit too. |
-| Fish 'n' chips | Each time it **hits**, it earns a **free move**. |
-| Riptide | After your turn, 1 of your checkers slides back 1 **pip**, from the top of a random **stack** (2 on day 2, 3 on day 3). |
+| Fish 'n' chips | When it **hits**: **Replay**. |
+| Riptide | After your turn, the top checker of 1 of your **stacks** slides back 1 **pip** (2 on day 2, 3 on day 3). |
 
 ## Design notes
 

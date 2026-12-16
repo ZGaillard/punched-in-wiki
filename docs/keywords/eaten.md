@@ -1,12 +1,12 @@
 ---
 name: Eaten
 status: implemented
-summary: "Out of the game for good. Its side has one fewer checker to bear off: a head start."
+summary: "Out of the game for good."
 ---
 
 ## Definition
 
-Out of the game for good. Its side has one fewer checker to bear off: a head start.
+Out of the game for good.
 
 ## Used by
 

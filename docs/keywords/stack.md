@@ -1,12 +1,12 @@
 ---
 name: Stack
 status: implemented
-summary: "2 or more checkers of one side on a point. The other side can't land there."
+summary: "2 or more checkers of one side on a point. The enemy can't land there."
 ---
 
 ## Definition
 
-2 or more checkers of one side on a point. The other side can't land there.
+2 or more checkers of one side on a point. The enemy can't land there.
 
 ## Used by
 

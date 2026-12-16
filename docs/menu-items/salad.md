@@ -3,7 +3,7 @@ name: Salad
 rarity: common
 type: TBD
 status: implemented
-summary: "When hit, it enters again right away, with the lowest number that can."
+summary: "When hit, it enters immediately, on the first available point."
 ---
 
 ## Effect

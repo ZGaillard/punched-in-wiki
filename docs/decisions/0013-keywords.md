@@ -7,6 +7,8 @@ tags: [ui, menu-items, shark, keywords]
 summary: Effect texts are short and lean on keywords, each explained on a panel beside the bill, as in Slay the Spire. Shark sushi's other blots are hit for real.
 ---
 
+The texts and keyword definitions below were shortened, and Free move replaced by Replay, by [decision 0015](0015-replay-and-shorter-texts.md).
+
 ## Context
 
 The bills' texts explained everything in one long sentence (Tacos: "Can hit a

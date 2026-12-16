@@ -1,12 +1,12 @@
 ---
 name: Pip
 status: implemented
-summary: "One step along the board, from a point to the next."
+summary: "One point along the board."
 ---
 
 ## Definition
 
-One step along the board, from a point to the next.
+One point along the board.
 
 ## Used by
 

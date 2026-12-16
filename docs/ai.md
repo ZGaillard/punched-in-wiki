@@ -67,7 +67,7 @@ well in any biome it appears in.
 | Fugu soup (Pufferfish) | its blot is less at risk: hitting it is a trade |
 | Sardine toast (Sardine) | Sardine toasts sharing a point are worth more |
 | Eaten alone (Sardine) | a Sardine you hit is a loss, and a Sardine blot risks the whole checker |
-| Surf and turf, Fish 'n' chips (the Shark) | the free move comes mid-turn, so the turn's search can't plan it; once earned, he plays it if it improves his position |
+| Surf and turf, Fish 'n' chips (the Shark) | the replay comes mid-turn and plays itself, so the turn's search can't plan it; after one, he chooses the rest of his turn again |
 | Riptide (biome rule) | none: it acts after your turn, and the AI sees where your blots drifted |
 
 An effect without a hint is still obeyed. The AI just doesn't plan for it.

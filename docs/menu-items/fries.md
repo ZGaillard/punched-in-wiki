@@ -3,7 +3,7 @@ name: Fries
 rarity: common
 type: TBD
 status: implemented
-summary: "Moves double on a 1, 2 or 3."
+summary: "On a 1, 2 or 3, it moves twice as far."
 ---
 
 ## Effect

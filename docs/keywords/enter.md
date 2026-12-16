@@ -1,12 +1,12 @@
 ---
 name: Enter
 status: implemented
-summary: "A checker on the bar comes back on the enemy's home board, on the point a die shows."
+summary: "Come back from the bar onto the enemy's home board, on the point a die shows."
 ---
 
 ## Definition
 
-A checker on the bar comes back on the enemy's home board, on the point a die shows.
+Come back from the bar onto the enemy's home board, on the point a die shows.
 
 ## Used by
 

@@ -1,12 +1,12 @@
 ---
 name: Double
 status: implemented
-summary: "Both dice show the same number: that side moves it 4 times."
+summary: "Both dice the same: move that number 4 times."
 ---
 
 ## Definition
 
-Both dice show the same number: that side moves it 4 times.
+Both dice the same: move that number 4 times.
 
 ## Used by
 

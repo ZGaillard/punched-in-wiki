@@ -1,12 +1,12 @@
 ---
 name: Blot
 status: implemented
-summary: "A checker alone on a point. An enemy checker landing there hits it."
+summary: "A checker alone on a point."
 ---
 
 ## Definition
 
-A checker alone on a point. An enemy checker landing there hits it.
+A checker alone on a point.
 
 ## Used by
 

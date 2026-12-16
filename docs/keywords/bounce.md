@@ -1,16 +1,16 @@
 ---
 name: Bounce
 status: implemented
-summary: "Instead of landing on an enemy stack, it hits the stack's top checker and stops on the pip just past it, if that pip is open."
+summary: "Instead of landing on a stack, it bounces to the next point."
 ---
 
 ## Definition
 
-Instead of landing on an enemy stack, it hits the stack's top checker and stops on the pip just past it, if that pip is open.
+Instead of landing on a stack, it bounces to the next point.
 
 ## Used by
 
-[Tacos](../menu-items/tacos.md).
+[Tacos](../menu-items/tacos.md), which on top of it sends the top checker of the stack it bounces off to the bar.
 
 ## Notes
 

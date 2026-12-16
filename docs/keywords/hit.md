@@ -1,12 +1,12 @@
 ---
 name: Hit
 status: implemented
-summary: "Landing on a lone enemy checker sends it to the bar."
+summary: "Landing on an enemy blot sends it to the bar."
 ---
 
 ## Definition
 
-Landing on a lone enemy checker sends it to the bar.
+Landing on an enemy blot sends it to the bar.
 
 ## Used by
 

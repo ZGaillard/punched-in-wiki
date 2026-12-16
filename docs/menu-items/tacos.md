@@ -3,12 +3,12 @@ name: Tacos
 rarity: common
 type: TBD
 status: implemented
-summary: "Can bounce off enemy stacks."
+summary: "Bounce. The top checker it bounces off goes to the bar."
 ---
 
 ## Effect
 
-It can move onto a point the enemy holds (2 or more checkers) when the next pip past that point is a valid landing: empty, one of yours, or an enemy blot. The top enemy checker of the held point goes to the bar (the others stay), and the taco bounces off onto the next pip, where it lands as a blot (or joins your checkers there).
+It has the [Bounce](../keywords/bounce.md) keyword, and more: it can move onto a point the enemy holds (2 or more checkers) when the next pip past that point is a valid landing: empty, one of yours, or an enemy blot. The top enemy checker of the held point goes to the bar (the others stay), and the taco bounces off onto the next pip, where it lands as a blot (or joins your checkers there).
 
 ## Interactions
 

@@ -1,12 +1,12 @@
 ---
 name: Bar
 status: implemented
-summary: "Where hit checkers wait. They must enter before their side moves anything else."
+summary: "Where hit checkers wait. They must enter before anything else of theirs moves."
 ---
 
 ## Definition
 
-Where hit checkers wait. They must enter before their side moves anything else.
+Where hit checkers wait. They must enter before anything else of theirs moves.
 
 ## Used by
 
