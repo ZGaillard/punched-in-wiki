@@ -4,7 +4,7 @@ name: Effects shown as they act
 date: 2026-12-15
 status: accepted
 tags: [ui]
-summary: Big moments get a banner mid-screen, other effects a stamp over the checker, explained the first time. The enemy's moves stay drawn as arrows, a free move shows its die, and the speed can be set.
+summary: Big moments get a banner mid-screen, other effects a stamp over the checker, explained the first time. A free move shows its die, and the speed can be set.
 ---
 
 ## Context
@@ -31,8 +31,9 @@ of suggestions (2026-12-15).
 - **Taught the first time:** the first time each effect is ever seen, a panel
   beside its stamp explains it (its [keyword](../keywords/index.md), else its
   text), and it stays longer.
-- **Move trails:** the enemy's moves of its turn stay drawn as dashed red
-  arrows until you play.
+- ~~**Move trails:** the enemy's moves of its turn stay drawn as dashed red
+  arrows until you play.~~ Removed on 2026-12-17: the enemy's moves leave no
+  trail.
 - **A free move has its die:** an extra die marked FREE in the tray.
 - **Settings** on the pause ticket, kept between sessions: the speed (slow,
   normal, fast) and the banners (on, or off: Shark sushi becomes a stamp, the
