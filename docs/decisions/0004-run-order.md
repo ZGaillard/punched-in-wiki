@@ -17,7 +17,9 @@ daily HP reset.
 
 The full order of a run:
 
-0. **Before the run:** menu item choice, then the **bar** for a starting relic.
+0. **Before the run:** ~~menu item choice, then~~ the **bar** for a starting relic.
+   No menu item choice before the run since 2026-12-21
+   ([decision 0016](0016-fewer-checkers.md)).
 1. **First biome**
     1. Service 1, then menu item choice, then the **dish pit**.
     2. Service 2, then menu item choice, then the **dish pit**.

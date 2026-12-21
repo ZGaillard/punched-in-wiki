@@ -15,12 +15,12 @@ characters, items and the decisions behind them.
   its usual words (checkers, hit, the bar, bear off); the checkers are drawn
   as kitchen bills.
 - A **run** lasts three days (Thursday, Friday, Saturday). Each day you face
-  one **biome**: two **regular games** against its three minions, then the
+  one **biome**: two **regular games**, each against one of its three minions, then the
   **boss game** against its boss. Then comes the final boss, **The Pig**, the
   owner.
 - There is no HP: if the enemy bears off all its checkers first, you lose the
   game, and the run with it.
-- Between games you improve your **menu** (your 15 checkers), buy
+- Between games you improve your **menu** (your checkers: 8 at the start, 15 for the final), buy
   **consumables** at the consumable shop and **relics** at the relic shop, and eat the
   **staff meal** at the end of each day.
 
@@ -47,11 +47,11 @@ characters, items and the decisions behind them.
 
     The order of a run: days, regular games, boss games and every stop in between.
 
--   :material-cards-playing-outline:{ .lg .middle } **[Drafting & curses](rules/drafting-and-curses.md)**
+-   :material-cards-playing-outline:{ .lg .middle } **[Drafting](rules/drafting.md)**
 
     ---
 
-    The menu item choice, rarities, and attached cursed items.
+    The menu item choice and rarities.
 
 -   :material-book-alphabet:{ .lg .middle } **[Glossary](rules/glossary.md)**
 

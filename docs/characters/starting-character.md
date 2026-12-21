@@ -2,7 +2,7 @@
 name: Starting character
 category: player
 status: approved
-summary: "The basic starting character, a raccoon. Starts with 15 Burgers."
+summary: "The basic starting character, a raccoon. Starts with 2 Fries, 2 Salads and 4 Burgers."
 ---
 
 ## Description
@@ -16,9 +16,16 @@ None.
 
 ## Starting menu
 
-15 × [Burger](../menu-items/burger.md). Burgers have no effect. Before the
-run, the player makes a first
-[menu item choice](../rules/drafting-and-curses.md#menu-item-choice-pick-1-of-3-then-swap).
+2 × [Fries](../menu-items/fries.md), 2 × [Salad](../menu-items/salad.md),
+4 × [Burger](../menu-items/burger.md): the 8 checkers of a run's first game
+([decision 0016](../decisions/0016-fewer-checkers.md)). Burgers have no
+effect. There is no
+[menu item choice](../rules/drafting.md#menu-item-choice-pick-1-of-3-then-add-it)
+before the run: the run starts with this menu.
+
+!!! note "For now"
+    This default menu is the starting character's menu for now; it will
+    change.
 
 ## Starting relic/consumables
 

@@ -20,8 +20,8 @@ their special checkers well is each checker's **hint**.
   everything), which is readable and can be learned.
 - **One style per biome.** The bosses play their biome's style, milder and
   sharper.
-- **One AI plays the three minions** of a regular game as a single player,
-  aware of every special checker on the board.
+- **One AI plays every enemy**: the one minion of a regular game, the boss of
+  a boss game, aware of every special checker on the board.
 - **Fair:** it sees the board, never your next roll (only the Fox will) and
   not your items.
 
@@ -66,9 +66,8 @@ well in any biome it appears in.
 |---|---|
 | Fugu soup (Pufferfish) | its blot is less at risk: hitting it is a trade |
 | Sardine toast (Sardine) | Sardine toasts sharing a point are worth more |
-| Eaten alone (Sardine) | a Sardine you hit is a loss, and a Sardine blot risks the whole checker |
 | Surf and turf, Fish 'n' chips (the Shark) | the replay comes mid-turn and plays itself, so the turn's search can't plan it; after one, he chooses the rest of his turn again |
-| Riptide (biome rule) | none: it acts after your turn, and the AI sees where your blots drifted |
+| Riptide (biome rule) | none: it acts after your turn, and the AI sees the position it left |
 
 An effect without a hint is still obeyed. The AI just doesn't plan for it.
 

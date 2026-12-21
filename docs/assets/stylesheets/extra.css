@@ -5,7 +5,6 @@
   --pi-grey: #5f6670;
   --pi-blue: #1d5fc9;
   --pi-amber: #9a5b00;
-  --pi-purple: #7b2fa8;
   --pi-green: #1e7a34;
   --pi-teal: #00796b;
   --pi-red: #c62828;
@@ -16,7 +15,6 @@
   --pi-grey: #b0b6bf;
   --pi-blue: #7fb0ff;
   --pi-amber: #ffc04d;
-  --pi-purple: #d39cf5;
   --pi-green: #6fd88a;
   --pi-teal: #4fd6c4;
   --pi-red: #ff8a80;
@@ -40,7 +38,6 @@
 .md-typeset .pi-badge--rarity-common { --pi-badge: var(--pi-grey); }
 .md-typeset .pi-badge--rarity-rare { --pi-badge: var(--pi-blue); }
 .md-typeset .pi-badge--rarity-legendary { --pi-badge: var(--pi-amber); }
-.md-typeset .pi-badge--rarity-cursed { --pi-badge: var(--pi-purple); }
 
 .md-typeset .pi-badge--status-idea {
   --pi-badge: var(--pi-grey);
@@ -76,10 +73,6 @@
 
 .md-typeset .pi-meta__label {
   color: var(--md-default-fg-color--light);
-}
-
-.md-typeset .pi-attached {
-  font-size: 0.75rem;
 }
 
 /* ---- Generated tables ---- */

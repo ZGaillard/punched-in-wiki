@@ -22,7 +22,7 @@ import os
 import posixpath
 import re
 import subprocess
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 
 import yaml
 from mkdocs.structure.files import File
@@ -37,8 +37,7 @@ log = logging.getLogger("mkdocs.plugins.punched_in")
 TBD = "TBD"
 STATUSES = ("idea", "approved", "implemented", "shelved", "cut")
 DECISION_STATUSES = ("proposed", "accepted", "superseded")
-RARITIES = ("common", "rare", "legendary", "cursed")
-RARITIES_NOT_CURSED = ("common", "rare", "legendary")
+RARITIES = ("common", "rare", "legendary")
 
 # Character categories, in the order the characters index lists them.
 CHARACTER_CATEGORIES = ("player", "boss", "minion", "shopkeeper", "npc")
@@ -99,14 +98,13 @@ COLLECTIONS = {
                 **SHARED,
                 "rarity": Field("enum", required=True, choices=RARITIES),
                 "type": Field("enum", required=True, choices=None),
-                "cursed_with": Field("str"),
             },
         ),
         Collection(
             "consumables", "Consumable", "consumable.md",
             {
                 **SHARED,
-                "rarity": Field("enum", choices=RARITIES_NOT_CURSED),
+                "rarity": Field("enum", choices=RARITIES),
                 "shop": Field("enum", choices=("dish-pit",), default="dish-pit"),
             },
         ),
@@ -114,7 +112,7 @@ COLLECTIONS = {
             "relics", "Relic", "relic.md",
             {
                 **SHARED,
-                "rarity": Field("enum", choices=RARITIES_NOT_CURSED),
+                "rarity": Field("enum", choices=RARITIES),
                 "shop": Field("enum", choices=("bar",), default="bar"),
             },
         ),
@@ -172,7 +170,6 @@ class Entry:
     file: File
     meta: dict
     updated: dt.datetime
-    attached_to: list[Entry] = field(default_factory=list)
 
     @property
     def slug(self) -> str:
@@ -342,22 +339,6 @@ def _validate_entry(entry: Entry) -> None:
 
 
 def _validate_links() -> None:
-    items = {e.slug: e for e in _entries["menu-items"]}
-    for entry in _entries["menu-items"]:
-        target_slug = entry.get("cursed_with")
-        if not target_slug:
-            continue
-        target = items.get(target_slug)
-        path = entry.file.src_uri
-        if target is None:
-            _warn(path, f"cursed_with '{target_slug}' does not match any menu item "
-                        "(expected the filename, without .md, of a cursed menu item)")
-        elif target.get("rarity") != "cursed":
-            _warn(path, f"cursed_with '{target_slug}' points to a menu item whose rarity is "
-                        f"'{target.get('rarity')}' (it must be 'cursed')")
-        else:
-            target.attached_to.append(entry)
-
     biomes = {e.slug for e in _entries["biomes"]}
     for entry in _entries["characters"]:
         biome = entry.get("biome")
@@ -630,10 +611,8 @@ def _render_characters(entries: list[Entry], page: Page) -> str:
 
 def _render_filterable(c: Collection, entries: list[Entry], page: Page) -> str:
     is_menu = c.key == "menu-items"
-    rarities = RARITIES if is_menu else RARITIES_NOT_CURSED
-
     groups = [{"key": "rarity", "label": "Rarity",
-               "options": [[r, _label(r)] for r in rarities]}]
+               "options": [[r, _label(r)] for r in RARITIES]}]
     if not is_menu:
         groups[0]["options"].append(["none", "Not set"])
     if is_menu:
@@ -642,7 +621,6 @@ def _render_filterable(c: Collection, entries: list[Entry], page: Page) -> str:
     groups.append({"key": "status", "label": "Status",
                    "options": [[s, _label(s)] for s in STATUSES]})
 
-    items = {e.slug: e for e in _entries["menu-items"]}
     rows = []
     for e in entries:
         rarity = e.get("rarity")
@@ -650,9 +628,6 @@ def _render_filterable(c: Collection, entries: list[Entry], page: Page) -> str:
         if is_menu:
             cells.append(_esc(e.get("type")))
         cells += [_status_badge(e), _esc(e.get("summary"))]
-        if is_menu:
-            target = items.get(e.get("cursed_with"))
-            cells.append(_link(target, page) if target else _esc(e.get("cursed_with")))
         attrs = {"data-name": e.title, "data-summary": e.get("summary"),
                  "data-rarity": rarity or "none", "data-status": e.get("status")}
         if is_menu:
@@ -660,8 +635,6 @@ def _render_filterable(c: Collection, entries: list[Entry], page: Page) -> str:
         rows.append((attrs, cells))
 
     headers = ["Name", "Rarity"] + (["Type"] if is_menu else []) + ["Status", "Summary"]
-    if is_menu:
-        headers.append("Cursed with")
     noun = {"menu-items": "items", "consumables": "consumables", "relics": "relics"}[c.key]
     attrs = (f' class="pi-collection" data-pi-noun="{noun}"'
              f' data-pi-filters="{_esc(json.dumps(groups))}"')
@@ -723,17 +696,11 @@ def _header(entry: Entry, page: Page) -> str:
     add("Build", _esc(entry.get("build")) if "build" in c.fields else "")
     add("Decided by", join("decided_by"))
     add("Author", _esc(entry.get("author")))
-    if c.key == "menu-items" and entry.get("cursed_with"):
-        target = next((e for e in _entries["menu-items"] if e.slug == entry.get("cursed_with")), None)
-        add("Cursed with", _link(target, page) if target else _esc(entry.get("cursed_with")))
     if c.key == "decisions" and entry.get("superseded_by"):
         target = next((e for e in _entries["decisions"] if e.get("id") == entry.get("superseded_by")), None)
         add("Superseded by", _link(target, page) if target else _esc(entry.get("superseded_by")))
 
     out = f'<div class="pi-meta">{"".join(parts)}</div>'
-    if entry.attached_to:
-        links = ", ".join(_link(e, page) for e in sorted(entry.attached_to, key=lambda e: e.title.casefold()))
-        out += f'\n\n<p class="pi-attached"><strong>Comes attached to:</strong> {links}</p>'
     return out
 
 

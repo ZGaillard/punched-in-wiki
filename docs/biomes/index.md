@@ -2,12 +2,18 @@
 
 There are 5 biomes, each tied to its boss: The Shark, The Fox, The Old
 Raccoon, The Sloth and The Snake. Each day of a run, the player faces one
-biome: 2 regular games against the boss's 3 minions, then the boss game against the
-boss. A run uses 3 of the 5 biomes. Biome names are not decided yet, so each
+biome: 2 regular games, each against one of the boss's 3 minions, then the
+boss game against the boss. A run uses 3 of the 5 biomes. Biome names are not decided yet, so each
 biome is named after its boss for now.
 
 After the third day comes the [final boss](../final-boss.md),
 [The Pig](../characters/the-pig.md).
+
+!!! note "Not reworked yet"
+    Only [The Shark](shark.md) is worked on. The other biomes are placeholders,
+    not reworked yet for fewer checkers and one minion a game
+    ([decision 0016](../decisions/0016-fewer-checkers.md)), and The Sloth will
+    be replaced.
 
 ## At a glance
 
@@ -30,22 +36,24 @@ Each biome's animals are one kind of restaurant staff.
 
 - **Biome rule:** each biome has a rule that applies in every one of its
   games (e.g. *Riptide* for The Shark, *Overgrowth* for The Sloth).
-- **Regular games:** all three minions play; each one owns 5 of the enemy's 15
-  checkers. They share one AI and one roll, playing as a single player. Each
-  minion only provides its special checkers and their effects.
+- **Regular games:** each regular game is against **one** minion, who owns
+  all the enemy's checkers; each day, 2 of the biome's 3 minions, drawn at
+  random ([decision 0016](../decisions/0016-fewer-checkers.md)). The enemy
+  has as many checkers as the player: 8 in the first game of a run, one more
+  each regular game (see
+  [Run structure](../rules/run-structure.md#checkers-per-game)).
 - **Special checkers:** each minion has one special checker type of its own, so
   each biome has 3 minion special checker types (15 across the 5 biomes).
   Special checkers look different on the board, so the player can always tell
   which ones they are.
-- **Scaling by day:** minions get stronger each day. Usually a minion has
-  **2 special checkers on day 1, 3 on day 2, 4 on day 3** (its other checkers are
-  normal); a biome page can make exceptions.
-- **Boss in the second regular game:** in every biome, the boss sneaks **1 / 2 / 3**
-  (by day) of his own special checkers into the second regular game. They always
-  replace non-special minion checkers, never special ones.
+- **Scaling by day:** minions get stronger each day: more special checkers
+  (its other checkers are normal). How many, by day and game, is TBD with
+  fewer checkers (see
+  [open questions](../decisions/open-questions.md#fewer-checkers)); a biome
+  page sets its own numbers for now.
 - **The boss game:** the boss also gets harder each day. His special checkers can
-  be a mix of types; on the last day, all 15 of his checkers are special.
-  Bosses can also have abilities not tied to checkers.
+  be a mix of types; how many is TBD, like the minions'. Bosses can also have
+  abilities not tied to checkers. The boss only plays his boss game.
 - **Placement:** almost every game uses the standard backgammon starting
   setup.
 

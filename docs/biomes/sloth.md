@@ -10,6 +10,12 @@ The biome tied to **The Sloth**. This page collects everything about the biome: 
 !!! info "Draft"
     Everything below the overview is `status: idea`.
 
+!!! note "Not reworked yet"
+    This biome is a placeholder: it is not reworked for fewer checkers and
+    one minion a game ([decision 0016](../decisions/0016-fewer-checkers.md)),
+    and The Sloth will be replaced. Its special checker counts are from the
+    15-checker games.
+
 ## Overview
 
 - **Animals:** forest animals.
@@ -141,24 +147,15 @@ Shares the minions' single AI (see [Game notes](#game-notes)).
 
 ## Game notes
 
-The three minions share one AI and play as a single player: one enemy turn,
-one roll. Each minion owns 5 of the enemy's 15 checkers and only provides its
-special checkers and their effects.
+Each regular game is against one minion, who owns all the enemy's checkers
+([decision 0016](../decisions/0016-fewer-checkers.md)); the Sloth no longer
+shows up in regular game 2. Not reworked yet: see the note at the top.
 
-| Day | Beaver | Capybara | Deer | Regular game 1 | Regular game 2 (+ Sloth) | Boss game |
-|-----|--------|----------|------|-----------|---------------------|-------|
-| 1   | 2      | 1        | 3    | 6         | 7                   | 6     |
-| 2   | 3      | 2        | 4    | 9         | 11                  | 10    |
-| 3   | 4      | 3        | 5    | 12        | 15                  | 15    |
-
-### Regular game 1
-
-The three minions only; no Sloth checkers.
-
-### Regular game 2
-
-The Sloth shows up early: **1 / 2 / 3 Butterfingers** checkers by day replace
-non-special minion checkers. Spill is saved for the boss game.
+| Day | Beaver | Capybara | Deer | Boss game |
+|-----|--------|----------|------|-----------|
+| 1   | 2      | 1        | 3    | 6         |
+| 2   | 3      | 2        | 4    | 10        |
+| 3   | 4      | 3        | 5    | 15        |
 
 ### Boss game
 

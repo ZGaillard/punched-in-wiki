@@ -39,8 +39,8 @@ rewording some.
 | Salad | When **hit**, it **enters** immediately, on the first available point. |
 | Fries | On a 1, 2 or 3, it moves twice as far. |
 | Tacos | **Bounce.** The top checker it bounces off goes to the **bar**. |
-| Burger (a Sardine's) | When **hit**, it is **eaten**. |
-| Sardine toast | **School.** When **hit**, it is **eaten**. |
+| Burger (a Sardine's) | ~~When **hit**, it is **eaten**.~~ No effect (Eaten alone removed, [decision 0016](0016-fewer-checkers.md)). |
+| Sardine toast | **School.** ~~When **hit**, it is **eaten**.~~ |
 | Fugu soup | **Poisonous.** |
 | Caught fish | After it **hits**, it hops ahead to its next checker. |
 | Surf and turf | Moved with a **double**: **Replay**. Once a turn. |

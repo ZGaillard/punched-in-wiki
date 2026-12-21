@@ -10,7 +10,7 @@ Landing on an enemy blot sends it to the bar.
 
 ## Used by
 
-Backgammon's own word. Used by [Salad](../menu-items/salad.md), Eaten alone, Caught fish, Shark sushi and Fish 'n' chips ([the Shark](../biomes/shark.md)).
+Backgammon's own word. Used by [Salad](../menu-items/salad.md), Caught fish, Shark sushi and Fish 'n' chips ([the Shark](../biomes/shark.md)).
 
 ## Notes
 

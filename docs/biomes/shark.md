@@ -26,16 +26,16 @@ The biome tied to **The Shark**. This page collects everything about the biome: 
 
 Applies in every game of the biome.
 
-- At the end of each of **your** turns (not the enemy's), a wave sweeps some
-  of your checkers back 1 pip: **1 checker on day 1, 2 on day 2, 3 on day 3**,
-  one at a time.
-- Each time, it picks a random point where you have **2 or more** checkers and
-  sweeps its **top** checker. Your blots are never swept, nor the enemy's
-  checkers.
-- A point whose checker can't go back is not picked, so another one is: the
-  point behind holds any enemy checker (it never hits), or it is at the edge
-  of the board. With no point left to pick, the rest is lost.
-- (Changed 2026-11-16: it used to make your blots drift.)
+- At the end of each of **your** turns (not the enemy's), if you have **no
+  blot** on the board, a wave sweeps **1** of your checkers back 1 pip, on
+  every day. With a blot anywhere on the board, nothing happens.
+- It sweeps the **top** checker of your **rearmost** point (the one farthest
+  from your home). The enemy's checkers are never swept.
+- A point whose checker can't go back is skipped for the next one: the point
+  behind holds any enemy checker (it never hits), or it is at the edge of the
+  board.
+- (Changed 2026-11-16: it used to make your blots drift. Changed 2026-12-20:
+  it used to sweep a random stack, 1 / 2 / 3 checkers by day, blots or not.)
 
 ## Boss: *The Shark*
 
@@ -47,7 +47,13 @@ The classic aggressive server who steals tables.
 
 ### Special checkers
 
-Special checkers: **3 / 4 / 5 of each dish** by day (9 / 12 / 15).
+Special checkers: **3 / 4 / 5 of each dish** by day for now, up to his
+checkers (10 / 12 / 14 in his boss games, [decision
+0016](../decisions/0016-fewer-checkers.md)).
+
+!!! note "TBD"
+    The numbers by day, being tested in the debug menu. See
+    [open questions](../decisions/open-questions.md#fewer-checkers).
 
 - **Surf and turf:** when he moves it with a die of a **double**, it moves
   once more by the same number at once, free (**Replay**). Once a turn.
@@ -56,11 +62,11 @@ Special checkers: **3 / 4 / 5 of each dish** by day (9 / 12 / 15).
 - **Fish 'n' chips:** when it hits, it moves again at once by the **same
   number** (**Replay**, automatic); each hit earns another.
 
-| Day | Surf and turf | Shark sushi | Fish 'n' chips | Total special |
-|-----|---------------|-------------|----------------|---------------|
-| 1   | 3             | 3           | 3              | 9             |
-| 2   | 4             | 4           | 4              | 12            |
-| 3   | 5             | 5           | 5              | 15 (all)      |
+| Day | His checkers | Surf and turf | Shark sushi | Fish 'n' chips | Total special |
+|-----|--------------|---------------|-------------|----------------|---------------|
+| 1   | 10           | 3             | 3           | 3              | 9             |
+| 2   | 12           | 4             | 4           | 4              | 12 (all)      |
+| 3   | 14           | 5             | 5           | 4              | 14 (all)      |
 
 ### Placement rule
 
@@ -87,9 +93,9 @@ Special checkers: **3 / 4 / 5** by day.
 - **Sardine toast** (special checkers only): when one moves, the other Sardine
   toasts on its point move with it: the same move with the same die, landing
   together (or borne off together). A plain Sardine moving doesn't take them.
-- **Eaten alone** (all 5 Sardine checkers): every Sardine you hit is removed
-  from the game for good (a hit checker is always alone on its point). The
-  enemy then has one checker fewer to bear off.
+- (Removed 2026-12-21: *Eaten alone*, every Sardine you hit removed from the
+  game for good. With one minion a game it would make the enemy win;
+  [decision 0016](../decisions/0016-fewer-checkers.md).)
 
 ### Placement rule
 
@@ -150,30 +156,27 @@ Shares the minions' single AI (see [Game notes](#game-notes)).
 
 ## Game notes
 
-The three minions share one AI and play as a single player: one enemy turn,
-one roll. Their style, **Shark minions**, values hitting your checkers ×1.8
-and minds its own blots only half as much: they hunt your blots and leave
-their own. Each minion's special checkers bring their hints (a Fugu soup blot
-is less at risk, Sardine toasts stick together, a lost Sardine counts against). See
-[Enemy AI](../ai.md). Each minion owns 5 of the enemy's 15 checkers and only provides its
-special checkers and their effects.
+Each regular game is against **one** minion, who owns all the enemy's
+checkers: each day, 2 of the three minions, drawn at random, one per regular
+game ([decision 0016](../decisions/0016-fewer-checkers.md)). The minions'
+style, **Shark minions**, values hitting your checkers ×1.8 and minds its own
+blots only half as much: they hunt your blots and leave their own. Each
+minion's special checkers bring their hints (a Fugu soup blot is less at
+risk, Sardine toasts stick together). See [Enemy AI](../ai.md).
 
-| Day | Sardine | Pufferfish | Pelican | Regular game 1 | Regular game 2 (+ Shark) | Boss game |
-|-----|---------|------------|---------|-----------|---------------------|-------|
-| 1   | 3       | 3          | 3       | 9         | 9 (+1 plain Shark)  | 9     |
-| 2   | 4       | 4          | 4       | 12        | 12 (+2 plain Shark) | 12    |
-| 3   | 5       | 5          | 5       | 15        | 15 (no plain left)  | 15    |
+Special checkers for now (TBD, see
+[open questions](../decisions/open-questions.md#fewer-checkers)):
 
-### Regular game 1
+| Day | Regular game 1 | Regular game 2 | Boss game |
+|-----|----------------|----------------|-----------|
+| 1   | 3 of 8         | 3 of 9         | 9 of 10   |
+| 2   | 4 of 10        | 4 of 11        | 12 of 12  |
+| 3   | 5 of 12        | 5 of 13        | 14 of 14  |
 
-The three minions only; no Shark checkers.
+### Regular games 1 and 2
 
-### Regular game 2
-
-The Shark shows up early: he replaces **1 / 2 / 3** (by day) of his minions'
-non-special checkers with his own plain ones. Minions keep the same number of
-special checkers as in regular game 1. On day 3 every minion checker is
-special, so he has none to take over.
+One minion each, a different one in each game of the day; its special
+checkers as above, its other checkers plain. No Shark checkers.
 
 ### Boss game
 
@@ -188,17 +191,18 @@ What each special checker's bill says in the game. The words in bold are
 
 | Checker | Text on the bill |
 |---|---|
-| Sardine toast | **School.** When **hit**, it is **eaten**. |
-| Eaten alone (every Sardine) | When **hit**, it is **eaten**. |
+| Sardine toast | **School.** |
 | Fugu soup | **Poisonous.** |
 | Caught fish | After it **hits**, it hops ahead to its next checker. |
 | Surf and turf | Moved with a **double**: **Replay**. Once a turn. |
 | Shark sushi | When it **hits**, all your other **blots** are hit too. |
 | Fish 'n' chips | When it **hits**: **Replay**. |
-| Riptide | After your turn, the top checker of 1 of your **stacks** slides back 1 **pip** (2 on day 2, 3 on day 3). |
+| Riptide | After your turn, if you have no **blots**, the top checker of your rearmost **stack** slides back 1 **pip**. |
 
 ## Design notes
 
 - The pelican stays in this biome even if a birds biome is added later.
-- On the board, the Sardines come as one school that shrinks as you eat them;
-  then the Shark comes for them ([decision 0008](../decisions/0008-enemies-behind-the-pass.md)).
+- On the board, the Sardines come as one school of four drawings
+  ([decision 0008](../decisions/0008-enemies-behind-the-pass.md)). It no
+  longer shrinks: Sardines are no longer eaten
+  ([decision 0016](../decisions/0016-fewer-checkers.md)).

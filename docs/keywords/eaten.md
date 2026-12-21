@@ -1,16 +1,21 @@
 ---
 name: Eaten
-status: implemented
+status: cut
 summary: "Out of the game for good."
 ---
 
+Removed on 2026-12-21, with the Sardines' Eaten alone rule
+([decision 0016](../decisions/0016-fewer-checkers.md)): no checker is eaten
+any more. Kept here for the older decisions that link to it.
+
 ## Definition
 
-Out of the game for good.
+~~Out of the game for good.~~
 
 ## Used by
 
-Eaten alone, on every [Sardine](../biomes/shark.md#minion-1-sardine): a power of the Sardines, good for the enemy.
+Nothing. It was used by Eaten alone, on every
+[Sardine](../biomes/shark.md#minion-1-sardine).
 
 ## Notes
 

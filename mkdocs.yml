@@ -106,7 +106,7 @@ nav:
   - Rules:
       - Core rules: rules/core-rules.md
       - Run structure: rules/run-structure.md
-      - Drafting & curses: rules/drafting-and-curses.md
+      - Drafting: rules/drafting.md
       - Glossary: rules/glossary.md
       - Keywords: keywords/index.md
       - Triggers: rules/triggers.md

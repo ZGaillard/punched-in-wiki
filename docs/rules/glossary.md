@@ -43,8 +43,8 @@ End turn
 ## Enemies
 
 Minion
-:   One of a biome's three regular enemies. In a regular game, each minion owns 5
-    of the enemy's 15 checkers. See [Characters](../characters/index.md#minions).
+:   One of a biome's three regular enemies. A regular game is against one
+    minion, who owns all the enemy's checkers. See [Characters](../characters/index.md#minions).
 
 Boss
 :   The enemy of a biome's boss game. See
@@ -77,14 +77,16 @@ Boss game
 :   A game against a biome's boss, the last game of a day.
 
 Menu
-:   The player's whole collection of checkers, always 15. See
-    [Drafting & curses](drafting-and-curses.md).
+:   The player's whole collection of checkers: exactly the player's checkers,
+    8 at the start of a run, growing to 15 for the final. See
+    [Drafting](drafting.md).
 
 Menu item
 :   One kind of checker the player can have on their menu.
 
 Menu item choice
-:   The draft: pick 1 of 3 menu items, before the run and after each regular game.
+:   The draft: pick 1 of 3 menu items and add it to the menu, after each
+    regular game and after Saturday's boss game. None before the run.
 
 ## Between games
 

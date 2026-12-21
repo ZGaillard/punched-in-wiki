@@ -10,21 +10,27 @@ run, see [Run structure](run-structure.md).
 - Each game is a game of **classic backgammon** (not Trictrac).
 - The board is **the board**. A checker on the board is an **checker**; the 24
   points keep their usual name, **points**.
-- The player's whole collection of checkers is their **menu**: always exactly
-  **15 checkers**. See [Drafting & curses](drafting-and-curses.md).
-- The enemy also always has **15 checkers**.
+- The player's whole collection of checkers is their **menu**. A run starts
+  at **8 checkers a side** and grows to **15** for the final; the menu holds
+  exactly the player's checkers. See
+  [Run structure](run-structure.md#checkers-per-game) and
+  [Drafting](drafting.md).
+- The enemy always has as many checkers as the player.
 - **Direction:** the player sits at the bottom of the board and moves
   clockwise, with their home board at the bottom left; the enemy plays the
   mirror image. The player's checkers have a fixed colour, and enemy checkers
   are tinted by biome. See [decision 0005](../decisions/0005-board-orientation.md).
 - **Placement:** almost every game uses the standard backgammon starting
-  setup. Exceptions are listed on each [biome page](../biomes/index.md).
+  setup, cut down to the game's checkers: with 8, 2 on each of the 24, mid,
+  8 and 6 points, each extra checker going toward the classic start (see
+  [Run structure](run-structure.md#checkers-per-game)). Exceptions are listed
+  on each [biome page](../biomes/index.md).
 
 ## Enemies
 
-- In a **regular game**, the enemy is the biome's three **minions**. Each one owns
-  5 of the enemy's 15 checkers. They share one AI and one roll, and play as a
-  single player.
+- In a **regular game**, the enemy is **one** of the biome's three
+  **minions**, who owns all the enemy's checkers
+  ([decision 0016](../decisions/0016-fewer-checkers.md)).
 - In a **boss game**, the enemy is the biome's **boss**.
 - Some enemy checkers are **special checkers**, with an ability of their own.
   They look different on the board, so the player can always tell which ones

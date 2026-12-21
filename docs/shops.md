@@ -11,6 +11,12 @@ one happens, see [Order of a run](rules/run-structure.md#order-of-a-run).
 | [Staff meal](#staff-meal) | [The Saint Bernard](characters/the-saint-bernard.md) | No effect for now | End of each day |
 | [Pause](#pause) | — | Pause menu | Any time |
 
+!!! warning "Placeholder implementation"
+    The order of the shops between games is a placeholder implementation: it
+    will change. The wiki has no consumable shop after a boss game; the
+    current build opens one after every game. See
+    [Order of a run](rules/run-structure.md#order-of-a-run).
+
 ## Consumable shop
 
 - Run by [The Elephant](characters/the-elephant.md).

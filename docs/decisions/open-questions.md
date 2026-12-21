@@ -11,13 +11,9 @@ It healed the player to full HP; with HP removed
 ([decision 0012](0012-no-hp.md)) it has no effect. Keep it with a new effect,
 or drop the stop? See [Shops & breaks](../shops.md#staff-meal).
 
-### Drafting and cursed items
+### Drafting
 
-- Can the player skip a menu item choice?
-- Can a cursed item replace another cursed item?
-- How are cursed items removed?
-
-See [Drafting & curses](../rules/drafting-and-curses.md).
+Can the player skip a menu item choice? See [Drafting](../rules/drafting.md).
 
 ## Run & economy
 
@@ -29,6 +25,19 @@ free or paid with the starting 10 coins?
 
 See [Shops & breaks](../shops.md#coins) and
 [Order of a run](../rules/run-structure.md#order-of-a-run).
+
+### Fewer checkers { #fewer-checkers }
+
+Left open by [decision 0016](0016-fewer-checkers.md) (runs start at 8
+checkers a side and grow):
+
+- How many special checkers each enemy has, by day and game (minions and
+  bosses). The user is testing numbers in the debug menu.
+- Coins and prices, now that fewer checkers are borne off in the early games.
+- The Pig, in the final (15 vs 15).
+
+See [Run structure](../rules/run-structure.md#checkers-per-game) and
+[Shops & breaks](../shops.md#coins).
 
 ### Choosing the biomes of a run
 
@@ -42,11 +51,12 @@ How are the 3 biomes of a run chosen among the 5? See
 Every biome is still named after its boss. See
 [Biomes](../biomes/index.md).
 
-### Boss special checkers on days 1 and 2
+### Special checkers by day
 
-How many special checkers a boss has on days 1 and 2 is set per biome for now
-(see [The Shark](../biomes/shark.md) and [The Sloth](../biomes/sloth.md)); no
-general rule yet.
+How many special checkers a minion or a boss has each day is set per biome
+for now (see [The Shark](../biomes/shark.md)); no general rule yet, and the
+numbers are open again with fewer checkers (see
+[Fewer checkers](#fewer-checkers)).
 
 ### The Snake
 
@@ -63,7 +73,7 @@ Playstyle: *the rush* or *the veteran*? See
 ### The Fox
 
 - Does she take ownership of your checkers, or swap positions on the board?
-- Whose effect does a swapped checker carry, given the 15-checker menu?
+- Whose effect does a swapped checker carry, given your menu?
 
 See [The Fox](../biomes/fox.md).
 

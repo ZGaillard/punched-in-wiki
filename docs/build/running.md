@@ -10,14 +10,18 @@
 
 ## The debug menu
 
-The main menu is a testing tool for now, with four tabs:
+The main menu is a testing tool for now, with four pages and a launch bar
+under them:
 
-- **Start**: any biome, day (or the final) and game of the day; come back to
-  the menu after one game, or go on with the run.
-- **AI & scenarios**: start from a saved position or a pasted position code.
-  The AI's controls wait there, disabled.
-- **Items**: open a shop at once, start with items and coins, force items into
-  the offers, and tune prices and weights.
+- **Test**: saved tests (presets); any biome, day (or the final) and game of
+  the day; the enemy (in a regular game, one of the biome's minions); each
+  side's checkers (1 to 15, the sides may differ) and the enemy's special
+  checkers, one number per kind, to try numbers before the progression is
+  set; who plays; a scenario or a pasted position code; your menu, items and
+  coins; come back to the menu after one game, or go on with the run.
+- **Balance**: the tuning numbers, each item's price, weight and offer chance.
+- **Tools**: the dice preview, the animation lab, the bill collection, the AI
+  styles, the hand-drawn font's playground.
 - **Settings**: game speed, window, open the F1 panel at start.
 
 A fixed **seed** in the header replays the biomes, the rolls and the offers.

@@ -80,16 +80,11 @@ name: Example item
 rarity: rare
 type: TBD
 status: idea
-cursed_with: example-cursed-item   # optional
 author: Example author             # optional
 tags: [example-tag]                # optional
 summary: One line shown in the index table.   # optional
 ---
 ```
-
-`cursed_with` is the filename (without `.md`) of the cursed menu item that
-comes attached to this one. That item must exist and have `rarity: cursed`; its
-page then shows "Comes attached to: Example item".
 
 ### Consumables
 
@@ -238,9 +233,8 @@ catches typos.
 
 | Field         | Type | Required | Values / notes |
 |---------------|------|----------|----------------|
-| `rarity`      | enum | yes      | `common`, `rare`, `legendary`, `cursed` |
+| `rarity`      | enum | yes      | `common`, `rare`, `legendary` |
 | `type`        | enum | yes      | One of `extra.item_types` in `mkdocs.yml` |
-| `cursed_with` | str  | no       | Slug of an existing menu item whose `rarity` is `cursed` |
 
 ### Consumables and relics
 
@@ -323,10 +317,9 @@ Every build checks every entry. Problems are printed as warnings naming the
 file, the field and the problem, for example:
 
 ```
-WARNING -  menu-items/example-item.md: rarity 'epic' is invalid (expected one of: common, rare, legendary, cursed)
+WARNING -  menu-items/example-item.md: rarity 'epic' is invalid (expected one of: common, rare, legendary)
 WARNING -  menu-items/example-item.md: name is required but missing
 WARNING -  menu-items/example-item.md: type 'Example' is invalid (expected one of: TBD) (allowed values are set by extra.item_types in mkdocs.yml)
-WARNING -  menu-items/example-item.md: cursed_with 'other-item' points to a menu item whose rarity is 'rare' (it must be 'cursed')
 WARNING -  decisions/0001-example.md: id must be in quotes to keep its leading zeros, e.g. id: "0001"
 ```
 

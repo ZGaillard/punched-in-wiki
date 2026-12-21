@@ -14,7 +14,7 @@ game repository's `docs/tasks/backlog/` (named in *italics* below). See
 | 3 | Losing the run | Losing a game ends the run; no HP ([decision 0012](decisions/0012-no-hp.md), which replaced the HP of 2026-11). | Done |
 | 4 | Enemies | Minions and bosses with their special checkers in every biome, and their colours. *shark-boss*, *enemy-tint-by-biome*, *bill-identity-in-codes*. | In progress: the Shark's biome is built, his minions and his three dishes (2026-11-16) |
 | 5 | Biome rules | One rule per biome, in every game of that biome. | In progress: Riptide (the Shark) is built |
-| 6 | Menu drafting and curses | The player's 15 checkers as a menu, drafted between games; curses. See [Drafting & curses](rules/drafting-and-curses.md). | In progress: 3 menu items work (Salad, Fries, Tacos), chosen in the debug menu; no drafting or curses yet |
+| 6 | Menu drafting | The player's checkers as a menu (8 growing to 15), drafted between games. See [Drafting](rules/drafting.md). | In progress: 3 menu items work (Salad, Fries, Tacos), chosen in the debug menu; no drafting yet |
 | 7 | Relic effects | Relics do what their pages say, on one hook system shared with special checkers and biome rules ([decision 0009](decisions/0009-effects-and-triggers.md)). *effect-hooks* (with the first menu items), then *relic-effects*. | Design decided; waits for a menu item or relic that needs a new trigger |
 | 8 | The final boss | The Pig and the final game. See [Final boss](final-boss.md). | Not started |
 | 9 | Meta-progression | What carries over between runs. See [Meta progression](meta-progression.md). | Not started |

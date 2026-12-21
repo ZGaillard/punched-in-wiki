@@ -80,5 +80,5 @@ Character page: [Swan](../characters/swan.md).
 ## Design notes
 
 - Does she take ownership of your checkers, or swap positions on the board?
-- The swap may clash with the 15-checker menu and checker identity: whose effect
+- The swap may clash with your menu and checker identity: whose effect
   does a swapped checker carry?

@@ -17,4 +17,4 @@ The "sexy" waitress. Seduces you into swapping checkers between you and her. Gen
 ## Design notes
 
 - Does she take ownership of your checkers, or swap positions on the board?
-- May clash with the 15-checker menu and checker identity: whose effect does a swapped checker carry?
+- May clash with your menu and checker identity: whose effect does a swapped checker carry?
