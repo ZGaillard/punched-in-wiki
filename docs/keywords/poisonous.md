@@ -1,5 +1,6 @@
 ---
 name: Poisonous
+kind: effect
 status: implemented
 summary: "The checker that hits it goes to the bar too."
 ---

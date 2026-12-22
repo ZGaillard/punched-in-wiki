@@ -117,11 +117,13 @@ shop: bar            # optional, bar is the default
 ### Keywords
 
 Template `_templates/keyword.md` → `docs/keywords/<slug>.md`.
-Required: `name`, `status`. The index lists keywords alphabetically.
+Required: `name`, `kind`, `status`. The index lists the `effect` keywords, then
+the `backgammon` words, each alphabetically; `cut` ones come last.
 
 ```yaml
 ---
 name: Example keyword
+kind: effect         # effect or backgammon
 status: idea
 summary: One-line definition shown in the index.
 ---
@@ -210,7 +212,9 @@ a link to their replacement.
 ### Other pages
 
 Rules, triggers, shops & breaks, meta progression, open questions, parking
-lot and roadmap are ordinary Markdown pages: edit them directly. A new standalone page must be
+lot, roadmap and cards are ordinary Markdown pages: edit them directly. Bill
+texts are kept on the Cards page (`docs/cards.md`), its art in
+`docs/assets/cards/`. A new standalone page must be
 added to `nav` in `mkdocs.yml`.
 
 ## 4. Frontmatter reference
@@ -245,7 +249,9 @@ catches typos.
 
 ### Keywords
 
-Shared fields only.
+| Field  | Type | Required | Values / notes |
+|--------|------|----------|----------------|
+| `kind` | enum | yes      | `effect` (an effect's own word), `backgammon` (a word of the classic game) |
 
 ### Characters
 

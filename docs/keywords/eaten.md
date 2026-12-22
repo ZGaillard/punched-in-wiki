@@ -1,5 +1,6 @@
 ---
 name: Eaten
+kind: effect
 status: cut
 summary: "Out of the game for good."
 ---

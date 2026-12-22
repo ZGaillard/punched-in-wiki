@@ -1,5 +1,6 @@
 ---
 name: Pip
+kind: backgammon
 status: implemented
 summary: "One point along the board."
 ---

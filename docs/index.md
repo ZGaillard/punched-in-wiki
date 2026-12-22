@@ -101,6 +101,12 @@ characters, items and the decisions behind them.
 
 <div class="grid cards" markdown>
 
+-   :material-cards-outline:{ .lg .middle } **[Cards](cards.md)**
+
+    ---
+
+    Every card, yours and the enemies': art, owner and bill text.
+
 -   :material-silverware-fork-knife:{ .lg .middle } **[Menu items](menu-items/index.md)**
 
     ---

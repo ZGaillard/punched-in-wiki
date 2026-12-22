@@ -1,5 +1,6 @@
 ---
 name: School
+kind: effect
 status: implemented
 summary: "Moves with every other checker of its kind on its point."
 ---

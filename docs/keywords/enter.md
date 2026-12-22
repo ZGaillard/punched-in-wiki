@@ -1,5 +1,6 @@
 ---
 name: Enter
+kind: backgammon
 status: implemented
 summary: "Come back from the bar onto the enemy's home board, on the point a die shows."
 ---

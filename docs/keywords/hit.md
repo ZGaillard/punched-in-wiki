@@ -1,5 +1,6 @@
 ---
 name: Hit
+kind: backgammon
 status: implemented
 summary: "Landing on an enemy blot sends it to the bar."
 ---

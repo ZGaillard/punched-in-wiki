@@ -120,6 +120,7 @@ nav:
       - Final boss: final-boss.md
       - Characters: characters/index.md
   - Content:
+      - Cards: cards.md
       - Menu items: menu-items/index.md
       - Consumables: consumables/index.md
       - Relics: relics/index.md

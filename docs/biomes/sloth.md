@@ -16,6 +16,19 @@ The biome tied to **The Sloth**. This page collects everything about the biome: 
     and The Sloth will be replaced. Its special checker counts are from the
     15-checker games.
 
+## New bill texts { #new-bill-texts }
+
+!!! note "Texts approved, effects on ice"
+    Approved on 2026-12-21: the new bill texts and their keywords. **Not
+    settled:** the effects' exact rules and how they show in the game. Those
+    will be decided together with their art, so nothing here is ready to build.
+
+The six new bills are on the [Cards](../cards.md#forest) page.
+
+The forest biome's new cast: **the Bear** replaces the Sloth as the boss, and
+**the Rabbit** replaces the Capybara; the Beaver and the Deer stay, with new
+effects. The sections further down describe the old cast.
+
 ## Overview
 
 - **Animals:** forest animals.

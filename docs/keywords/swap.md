@@ -1,5 +1,6 @@
 ---
 name: Swap
+kind: effect
 status: idea
 summary: "Exchanging checkers between you and the enemy."
 ---

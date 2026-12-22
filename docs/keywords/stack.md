@@ -1,5 +1,6 @@
 ---
 name: Stack
+kind: backgammon
 status: implemented
 summary: "2 or more checkers of one side on a point. The enemy can't land there."
 ---

@@ -185,19 +185,11 @@ counts above.
 
 ## Bill texts
 
-What each special checker's bill says in the game. The words in bold are
-[keywords](../keywords/index.md), explained on a panel beside the bill
-([decision 0013](../decisions/0013-keywords.md)).
+The six dishes' texts and art are on the [Cards](../cards.md#the-sharks-biome)
+page. Riptide, the biome rule, says:
 
-| Checker | Text on the bill |
-|---|---|
-| Sardine toast | **School.** |
-| Fugu soup | **Poisonous.** |
-| Caught fish | After it **hits**, it hops ahead to its next checker. |
-| Surf and turf | Moved with a **double**: **Replay**. Once a turn. |
-| Shark sushi | When it **hits**, all your other **blots** are hit too. |
-| Fish 'n' chips | When it **hits**: **Replay**. |
-| Riptide | After your turn, if you have no **blots**, the top checker of your rearmost **stack** slides back 1 **pip**. |
+> After your turn, if you have no **blots**, the top checker of your rearmost
+> **stack** slides back 1 **pip**.
 
 ## Design notes
 

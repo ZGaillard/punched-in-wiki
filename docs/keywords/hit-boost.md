@@ -1,5 +1,6 @@
 ---
 name: Hit boost
+kind: effect
 status: idea
 summary: "The enemy gets a boost from hitting your checkers."
 ---

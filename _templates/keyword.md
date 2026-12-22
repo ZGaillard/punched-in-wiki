@@ -1,5 +1,6 @@
 ---
 name: Keyword
+kind: effect               # effect | backgammon
 status: idea               # idea | approved | implemented | shelved | cut
 # author: Your name          # optional: who wrote the entry
 # tags: [tag-one, tag-two]   # optional: free tags, listed on the Tags page
@@ -10,7 +11,7 @@ status: idea               # idea | approved | implemented | shelved | cut
   KEYWORD TEMPLATE — delete this comment once the entry is filled in.
   Copy to:   docs/keywords/
   Filename:  the name in lowercase, words separated by dashes, e.g. my-entry-name.md
-  Required:  name, status
+  Required:  name, kind, status
   Optional fields are commented out in the frontmatter above: remove the
   leading "# " to use one.
   Nothing else needs editing: the entry appears in the index, the Tags page,

@@ -190,3 +190,23 @@
 .md-typeset .pi-collection [hidden] {
   display: none;
 }
+
+/* ---- Cards page: the dish art on a paper-coloured panel, in both palettes ---- */
+.md-typeset .pi-cards .pi-card-art {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 8rem;
+  padding: 0.6rem;
+  border-radius: 0.2rem;
+  background: #efe6d2;
+  object-fit: contain;
+}
+
+.md-typeset .pi-cards .pi-card-art--none {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed #8a7a5c;
+  color: #5f5238;
+}

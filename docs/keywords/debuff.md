@@ -1,5 +1,6 @@
 ---
 name: Debuff
+kind: effect
 status: idea
 summary: "A negative effect applied to you."
 ---

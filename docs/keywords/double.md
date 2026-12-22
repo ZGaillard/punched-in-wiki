@@ -1,5 +1,6 @@
 ---
 name: Double
+kind: backgammon
 status: implemented
 summary: "Both dice the same: move that number 4 times."
 ---

@@ -1,5 +1,6 @@
 ---
 name: Mistakes
+kind: effect
 status: idea
 summary: "The boss's errors cause you problems during the game."
 ---

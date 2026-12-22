@@ -1,5 +1,6 @@
 ---
 name: Bar
+kind: backgammon
 status: implemented
 summary: "Where hit checkers wait. They must enter before anything else of theirs moves."
 ---

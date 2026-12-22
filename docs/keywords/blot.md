@@ -1,5 +1,6 @@
 ---
 name: Blot
+kind: backgammon
 status: implemented
 summary: "A checker alone on a point."
 ---

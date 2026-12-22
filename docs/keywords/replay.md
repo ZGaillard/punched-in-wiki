@@ -1,5 +1,6 @@
 ---
 name: Replay
+kind: effect
 status: implemented
 summary: "If it can, it moves again immediately by the same number."
 ---

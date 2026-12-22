@@ -39,6 +39,10 @@ STATUSES = ("idea", "approved", "implemented", "shelved", "cut")
 DECISION_STATUSES = ("proposed", "accepted", "superseded")
 RARITIES = ("common", "rare", "legendary")
 
+# Keyword kinds, in the order the keywords index lists them.
+KEYWORD_KINDS = ("effect", "backgammon")
+KIND_HEADINGS = {"effect": "Effect keywords", "backgammon": "Backgammon words"}
+
 # Character categories, in the order the characters index lists them.
 CHARACTER_CATEGORIES = ("player", "boss", "minion", "shopkeeper", "npc")
 CATEGORY_HEADINGS = {"player": "Player", "boss": "Bosses", "minion": "Minions",
@@ -116,7 +120,10 @@ COLLECTIONS = {
                 "shop": Field("enum", choices=("bar",), default="bar"),
             },
         ),
-        Collection("keywords", "Keyword", "keyword.md", dict(SHARED)),
+        Collection(
+            "keywords", "Keyword", "keyword.md",
+            {**SHARED, "kind": Field("enum", required=True, choices=KEYWORD_KINDS)},
+        ),
         Collection(
             "biomes", "Biome", "biome.md",
             {**SHARED, "boss": Field("str", required=True)},
@@ -527,11 +534,7 @@ def _render_collection(c: Collection, page: Page) -> str:
         return _render_characters(entries, page)
 
     if c.key == "keywords":
-        lines = []
-        for e in entries:
-            summary = f" — {e.get('summary')}" if e.get("summary") else ""
-            lines.append(f"- **{_md_link(e, page)}** {_status_badge(e)}{summary}")
-        return "\n".join(lines)
+        return _render_keywords(entries, page)
 
     if c.key == "biomes":
         cards = []
@@ -583,6 +586,23 @@ def _render_collection(c: Collection, page: Page) -> str:
                 status += " by " + _link(replacement, page, replacement.get("id"))
         rows.append((attrs, [_esc(e.get("id")), _esc(e.date() or e.meta.get("date", "")), title, status]))
     return _table(["Id", "Date", "Title", "Status"], rows)
+
+
+def _render_keywords(entries: list[Entry], page: Page) -> str:
+    """One list per kind; the cut ones, whatever their kind, come last."""
+    live = [e for e in entries if e.get("status") != "cut"]
+    groups = [(KIND_HEADINGS[k], [e for e in live if e.get("kind") == k]) for k in KEYWORD_KINDS]
+    groups.append(("Removed", [e for e in entries if e.get("status") == "cut"]))
+    sections = []
+    for heading, group in groups:
+        if not group:
+            continue
+        lines = [f"## {heading}\n"]
+        for e in group:
+            summary = f" — {e.get('summary')}" if e.get("summary") else ""
+            lines.append(f"- **{_md_link(e, page)}** {_status_badge(e)}{summary}")
+        sections.append("\n".join(lines) + "\n")
+    return "\n".join(sections)
 
 
 def _boss_character(biome: Entry) -> Entry | None:

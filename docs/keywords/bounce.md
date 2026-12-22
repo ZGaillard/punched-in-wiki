@@ -1,5 +1,6 @@
 ---
 name: Bounce
+kind: effect
 status: implemented
 summary: "Instead of landing on a stack, it bounces to the next point."
 ---
