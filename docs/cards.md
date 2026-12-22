@@ -1,10 +1,11 @@
 # Cards
 
-Every checker with a dish of its own: its art, its owner and the text on its
-bill, word for word. The words in bold are [keywords](keywords/index.md). A
+Every card's bill as you read it in the game, its owner, and its text word for
+word. The words in bold are [keywords](keywords/index.md). A
 plain enemy checker is a Burger.
 
 This page is where the bill texts are kept; the biome pages hold the full rules.
+The bills are drawn by the game itself (`tools/render_bills.gd`).
 
 ## Yours
 
@@ -12,7 +13,7 @@ In the game. Each has a page with its rules in [Menu items](menu-items/index.md)
 
 <div class="grid cards pi-cards" markdown>
 
--   ![Burger](assets/cards/burger.png){ .pi-card-art }
+-   ![Burger, its bill](assets/cards/burger.png){ .pi-bill }
 
     **[Burger](menu-items/burger.md)**<br>Yours
 
@@ -20,7 +21,7 @@ In the game. Each has a page with its rules in [Menu items](menu-items/index.md)
 
     No effect.
 
--   ![Fries](assets/cards/fries.png){ .pi-card-art }
+-   ![Fries, its bill](assets/cards/fries.png){ .pi-bill }
 
     **[Fries](menu-items/fries.md)**<br>Yours
 
@@ -28,7 +29,7 @@ In the game. Each has a page with its rules in [Menu items](menu-items/index.md)
 
     On a 1, 2 or 3, it moves twice as far.
 
--   ![Salad](assets/cards/salad.png){ .pi-card-art }
+-   ![Salad, its bill](assets/cards/salad.png){ .pi-bill }
 
     **[Salad](menu-items/salad.md)**<br>Yours
 
@@ -36,7 +37,7 @@ In the game. Each has a page with its rules in [Menu items](menu-items/index.md)
 
     When [**hit**](keywords/hit.md), it [**enters**](keywords/enter.md) immediately, on the first available point.
 
--   ![Tacos](assets/cards/tacos.png){ .pi-card-art }
+-   ![Tacos, its bill](assets/cards/tacos.png){ .pi-bill }
 
     **[Tacos](menu-items/tacos.md)**<br>Yours
 
@@ -52,7 +53,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
 <div class="grid cards pi-cards" markdown>
 
--   ![Sardine toast](assets/cards/sardinetoast.png){ .pi-card-art }
+-   ![Sardine toast, its bill](assets/cards/sardine-toast.png){ .pi-bill }
 
     **Sardine toast**<br>[Sardine](characters/sardine.md)
 
@@ -60,7 +61,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
     [**School**](keywords/school.md).
 
--   ![Fugu soup](assets/cards/fugusoup.png){ .pi-card-art }
+-   ![Fugu soup, its bill](assets/cards/fugu-soup.png){ .pi-bill }
 
     **Fugu soup**<br>[Pufferfish](characters/pufferfish.md)
 
@@ -68,7 +69,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
     [**Poisonous**](keywords/poisonous.md).
 
--   ![Caught fish](assets/cards/caughtfish.png){ .pi-card-art }
+-   ![Caught fish, its bill](assets/cards/caught-fish.png){ .pi-bill }
 
     **Caught fish**<br>[Pelican](characters/pelican.md)
 
@@ -76,7 +77,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
     After it [**hits**](keywords/hit.md), it hops ahead to its next checker.
 
--   ![Surf and turf](assets/cards/surfnturf.png){ .pi-card-art }
+-   ![Surf and turf, its bill](assets/cards/surf-and-turf.png){ .pi-bill }
 
     **Surf and turf**<br>[The Shark](characters/the-shark.md)
 
@@ -84,7 +85,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
     Moved with a [**double**](keywords/double.md): [**Replay**](keywords/replay.md). Once a turn.
 
--   ![Shark sushi](assets/cards/sharksushi.png){ .pi-card-art }
+-   ![Shark sushi, its bill](assets/cards/shark-sushi.png){ .pi-bill }
 
     **Shark sushi**<br>[The Shark](characters/the-shark.md)
 
@@ -92,7 +93,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
     When it [**hits**](keywords/hit.md), all your other [**blots**](keywords/blot.md) are hit too.
 
--   ![Fish 'n' chips](assets/cards/fishnchips.png){ .pi-card-art }
+-   ![Fish 'n' chips, its bill](assets/cards/fish-n-chips.png){ .pi-bill }
 
     **Fish 'n' chips**<br>[The Shark](characters/the-shark.md)
 
@@ -107,11 +108,12 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 !!! note "Texts approved, effects on ice"
     The texts and their keywords are approved (2026-12-21). The effects' exact
     rules, how they show in the game and their art will be decided together, so
-    these are not in the game and not ready to build.
+    these are not in the game and not ready to build. The bills are previews: no
+    dish art yet, and the game's default enemy colours.
 
 <div class="grid cards pi-cards" markdown>
 
--   <span class="pi-card-art pi-card-art--none">Art to come</span>
+-   ![Beaver tail, its bill](assets/cards/beaver-tail.png){ .pi-bill }
 
     **Beaver tail**<br>[Beaver](characters/beaver.md)
 
@@ -119,7 +121,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
     When [**settled**](keywords/settled.md), it builds a [**dam**](keywords/dam.md) on the next point.
 
--   <span class="pi-card-art pi-card-art--none">Art to come</span>
+-   ![Venison steak, its bill](assets/cards/venison-steak.png){ .pi-bill }
 
     **Venison steak**<br>[Deer](characters/deer.md)
 
@@ -127,7 +129,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
     When [**hit**](keywords/hit.md): [**Escape**](keywords/escape.md).
 
--   <span class="pi-card-art pi-card-art--none">Art to come</span>
+-   ![Rabbit ragout, its bill](assets/cards/rabbit-ragout.png){ .pi-bill }
 
     **Rabbit ragout**<br>Rabbit
 
@@ -135,7 +137,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
     When [**settled**](keywords/settled.md): [**Burrow**](keywords/burrow.md).
 
--   <span class="pi-card-art pi-card-art--none">Art to come</span>
+-   ![Honey glazed mushroom, its bill](assets/cards/honey-glazed-mushroom.png){ .pi-bill }
 
     **Honey glazed mushroom**<br>The Bear
 
@@ -143,7 +145,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
     Your checkers in its [**quadrant**](keywords/quadrant.md) move 1 [**pip**](keywords/pip.md) less.
 
--   <span class="pi-card-art pi-card-art--none">Art to come</span>
+-   ![Bear brisket, its bill](assets/cards/bear-brisket.png){ .pi-bill }
 
     **Bear brisket**<br>The Bear
 
@@ -151,7 +153,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
     When it leaves a point as a [**blot**](keywords/blot.md), it leaves a [**dirty dish**](keywords/dirty-dish.md).
 
--   <span class="pi-card-art pi-card-art--none">Art to come</span>
+-   ![Forest berry cheesecake, its bill](assets/cards/forest-berry-cheesecake.png){ .pi-bill }
 
     **Forest berry cheesecake**<br>The Bear
 

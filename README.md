@@ -213,8 +213,9 @@ a link to their replacement.
 
 Rules, triggers, shops & breaks, meta progression, open questions, parking
 lot, roadmap and cards are ordinary Markdown pages: edit them directly. Bill
-texts are kept on the Cards page (`docs/cards.md`), its art in
-`docs/assets/cards/`. A new standalone page must be
+texts are kept on the Cards page (`docs/cards.md`). The bills shown there are
+drawn by the game: after a bill changes, run `tools/render_bills.gd` again (how
+is at its top) to redo the images in `docs/assets/cards/`. A new standalone page must be
 added to `nav` in `mkdocs.yml`.
 
 ## 4. Frontmatter reference
