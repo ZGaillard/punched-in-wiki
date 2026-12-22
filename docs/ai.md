@@ -53,9 +53,9 @@ part of its own position, and how loosely it picks.
 | Base | biomes without a style yet, the final | — | — |
 | Shark minions | the Shark's regular games | hitting (×1.8), keeping hit checkers out | its own blots (×0.5), racing |
 | The Shark | his boss game | the same, milder (hitting ×1.5, blots ×0.7) | |
+| Forest minions | the [Bear](biomes/bear.md)'s regular games | long primes (×1.8), made points and anchors (×1.3), its home board (×1.2) | hitting (×0.8), racing |
+| The Bear | his boss game | the same walls, played sharper | racing |
 
-The [Sloth](biomes/sloth.md)'s style will be a builder of walls (Primer,
-Cautious).
 
 ## Hints
 
@@ -67,6 +67,12 @@ well in any biome it appears in.
 | Fugu soup (Pufferfish) | its blot is less at risk: hitting it is a trade |
 | Sardine toast (Sardine) | Sardine toasts sharing a point are worth more |
 | Surf and turf, Fish 'n' chips (the Shark) | the replay comes mid-turn and plays itself, so the turn's search can't plan it; after one, he chooses the rest of his turn again |
+| Beaver tail (Beaver) | one about to build its dam is worth a made point |
+| Rabbit ragout (Rabbit) | one about to hide is in no danger |
+| Venison steak (Deer) | its blot is less at risk: it may escape |
+| Honey glazed mushroom (the Bear) | each of your checkers it slows is worth a little; the shots it shortens are counted |
+| Bear brisket (the Bear) | a lone dirty dish is worth a little: one checker there makes the point |
+| Forest berry cheesecake (the Bear) | none: safe at home, it counts as a made point |
 | Riptide (biome rule) | none: it acts after your turn, and the AI sees the position it left |
 
 An effect without a hint is still obeyed. The AI just doesn't plan for it.

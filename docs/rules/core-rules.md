@@ -54,8 +54,8 @@ Hitting a lone enemy checker (a **blot**) **hits** it: it goes to the
 **bar** (backgammon's "bar") and must re-enter the board before its side
 can move anything else, as in classic backgammon.
 
-Some special checkers change this: for example the Sloth biome's
-[Deer](../biomes/sloth.md#minion-3-deer) can escape instead of going to the
+Some special checkers change this: for example the Bear biome's
+[Deer](../biomes/bear.md#minion-3-deer) can escape instead of going to the
 bar, and the Shark biome's
 [Pelican](../biomes/shark.md#minion-3-pelican) freezes the checkers it hits.
 

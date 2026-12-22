@@ -1,7 +1,7 @@
 # Biomes
 
 There are 5 biomes, each tied to its boss: The Shark, The Fox, The Old
-Raccoon, The Sloth and The Snake. Each day of a run, the player faces one
+Raccoon, The Bear and The Snake. Each day of a run, the player faces one
 biome: 2 regular games, each against one of the boss's 3 minions, then the
 boss game against the boss. A run uses 3 of the 5 biomes. Biome names are not decided yet, so each
 biome is named after its boss for now.
@@ -10,10 +10,9 @@ After the third day comes the [final boss](../final-boss.md),
 [The Pig](../characters/the-pig.md).
 
 !!! note "Not reworked yet"
-    Only [The Shark](shark.md) is worked on. The other biomes are placeholders,
-    not reworked yet for fewer checkers and one minion a game
-    ([decision 0016](../decisions/0016-fewer-checkers.md)), and The Sloth will
-    be replaced.
+    Only [The Shark](shark.md) and [The Bear](bear.md) are worked on. The other
+    three biomes are placeholders, not reworked yet for fewer checkers and one
+    minion a game ([decision 0016](../decisions/0016-fewer-checkers.md)).
 
 ## At a glance
 
@@ -24,7 +23,7 @@ Each biome's animals are one kind of restaurant staff.
 | [The Shark](shark.md) | Marine animals | Servers | [Riptide](shark.md#biome-rule-riptide) | [Hit boost](../keywords/hit-boost.md) |
 | [The Fox](fox.md) | TBD | Waitresses | TBD | [Swap](../keywords/swap.md) |
 | [The Old Raccoon](old-raccoon.md) | City animals | Cooks | TBD | TBD |
-| [The Sloth](sloth.md) | Forest animals | Busboys | [Overgrowth](sloth.md#biome-rule-overgrowth) | [Mistakes](../keywords/mistakes.md) |
+| [The Bear](bear.md) | Forest animals | Busboys | [Overgrowth](bear.md#biome-rule-overgrowth) | [Settled](../keywords/settled.md) |
 | [The Snake](snake.md) | Reptiles | The drinks bar | TBD | [Debuff](../keywords/debuff.md) |
 
 <!-- collection: biomes -->
@@ -35,7 +34,7 @@ Each biome's animals are one kind of restaurant staff.
     This section is `status: idea`.
 
 - **Biome rule:** each biome has a rule that applies in every one of its
-  games (e.g. *Riptide* for The Shark, *Overgrowth* for The Sloth).
+  games (e.g. *Riptide* for The Shark, *Overgrowth* for The Bear).
 - **Regular games:** each regular game is against **one** minion, who owns
   all the enemy's checkers; each day, 2 of the biome's 3 minions, drawn at
   random ([decision 0016](../decisions/0016-fewer-checkers.md)). The enemy

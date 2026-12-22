@@ -1,7 +1,7 @@
 ---
 name: Quadrant
 kind: backgammon
-status: approved
+status: implemented
 summary: "A quarter of the board: 6 points."
 ---
 
@@ -15,6 +15,6 @@ A quarter of the board: 6 points.
 
 ## Notes
 
-The wording is approved (2026-12-21). The effects that use it are on ice: their
-exact rules, how they show in the game and their art will be decided together.
-Not in the game yet.
+The wording is approved (2026-12-21), and it is in the game with Honey glazed
+mushroom. The quadrants are each side's home board and the six points before it
+(the rules are on [the Bear's page](../biomes/bear.md#boss-the-bear)).

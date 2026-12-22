@@ -144,7 +144,7 @@ status: idea
 
 Do not add an H1: the title is generated from `name`, or "`<boss>` biome"
 while `name` is `TBD`. The five main biomes are listed in a fixed order
-(Shark, Fox, Old Raccoon, Sloth, Snake); other biomes come after them,
+(Shark, Fox, Old Raccoon, Bear, Snake); other biomes come after them,
 alphabetically. The five main biome pages are also in the navigation sidebar
 (`nav` in `mkdocs.yml`); a new biome page only needs adding there if it should
 appear in the sidebar too.

@@ -1,7 +1,7 @@
 ---
 name: Home board
 kind: backgammon
-status: approved
+status: implemented
 summary: "A side's last 6 points, where it bears off."
 ---
 
@@ -15,6 +15,5 @@ A side's last 6 points, where it bears off.
 
 ## Notes
 
-The wording is approved (2026-12-21). The effects that use it are on ice: their
-exact rules, how they show in the game and their art will be decided together.
-Not in the game yet.
+The wording is approved (2026-12-21), and it is in the game with Forest berry
+cheesecake, whose rules are on [the Bear's page](../biomes/bear.md#boss-the-bear).

@@ -105,13 +105,9 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
 ## The forest biome { #forest }
 
-!!! note "Three built, the Bear's on ice"
-    The texts and their keywords are approved (2026-12-21). Beaver tail, Venison
-    steak and Rabbit ragout are in the game with placeholder art (2026-12-22);
-    their rules are on their keywords' pages. The Bear's three are not: their
-    exact rules, how they show in the game and their art will be decided
-    together. The bills are previews: no dish art yet, and the game's default
-    enemy colours.
+In the game with placeholder art (2026-12-22). Full rules on the
+[biome page](biomes/bear.md). The bills are previews: no dish art yet, and the
+game's default enemy colours.
 
 <div class="grid cards pi-cards" markdown>
 
@@ -133,7 +129,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
 -   ![Rabbit ragout, its bill](assets/cards/rabbit-ragout.png){ .pi-bill }
 
-    **Rabbit ragout**<br>Rabbit
+    **Rabbit ragout**<br>[Rabbit](characters/rabbit.md)
 
     ---
 
@@ -141,7 +137,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
 -   ![Honey glazed mushroom, its bill](assets/cards/honey-glazed-mushroom.png){ .pi-bill }
 
-    **Honey glazed mushroom**<br>The Bear
+    **Honey glazed mushroom**<br>[The Bear](characters/the-bear.md)
 
     ---
 
@@ -149,7 +145,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
 -   ![Bear brisket, its bill](assets/cards/bear-brisket.png){ .pi-bill }
 
-    **Bear brisket**<br>The Bear
+    **Bear brisket**<br>[The Bear](characters/the-bear.md)
 
     ---
 
@@ -157,7 +153,7 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
 -   ![Forest berry cheesecake, its bill](assets/cards/forest-berry-cheesecake.png){ .pi-bill }
 
-    **Forest berry cheesecake**<br>The Bear
+    **Forest berry cheesecake**<br>[The Bear](characters/the-bear.md)
 
     ---
 

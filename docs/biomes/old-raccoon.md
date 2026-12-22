@@ -9,7 +9,7 @@ The biome tied to **The Old Raccoon**. This page collects everything about the b
 
 !!! info "Early draft"
     Only the general idea of this biome exists so far (`status: idea`). See
-    [The Shark](shark.md) or [The Sloth](sloth.md) for what a finished biome
+    [The Shark](shark.md) or [The Bear](bear.md) for what a finished biome
     page looks like.
 
 ## Overview

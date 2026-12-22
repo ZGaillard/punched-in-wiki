@@ -11,7 +11,7 @@ The enemy's clumsy errors leave obstacles that cause you problems during the gam
 
 ## Used by
 
-- [The Sloth](../biomes/sloth.md): *Butterfingers* and *Spill* checkers drop dirty plates that block your checkers.
+- Nobody now. It was the Sloth's, whom [the Bear](../biomes/bear.md) replaced (2026-12-21).
 
 ## Notes
 

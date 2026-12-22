@@ -49,7 +49,7 @@ CATEGORY_HEADINGS = {"player": "Player", "boss": "Bosses", "minion": "Minions",
                      "shopkeeper": "Shopkeepers", "npc": "NPCs"}
 
 # Biomes are listed in this order; biomes not in the list come after, A–Z.
-BIOME_ORDER = ("shark", "fox", "old-raccoon", "sloth", "snake")
+BIOME_ORDER = ("shark", "fox", "old-raccoon", "bear", "snake")
 
 # Files inside a collection folder that are pages, not entries.
 NOT_ENTRIES = {"index.md", "open-questions.md"}

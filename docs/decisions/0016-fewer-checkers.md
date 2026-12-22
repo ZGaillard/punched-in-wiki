@@ -46,7 +46,8 @@ wanted runs to start small and grow, one enemy at a time.
   the Sardines would leave the enemy fewer checkers to bear off and make it
   win.
 - **Only the marine biome (the Shark) is worked on.** The other biomes are
-  placeholders, not reworked for this yet, and the Sloth will be replaced.
+  placeholders, not reworked for this yet, and the Sloth will be replaced
+  (done: [the Bear](../biomes/bear.md), 2026-12-22).
 
 ### Later answers, 2026-12-21
 
