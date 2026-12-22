@@ -1,7 +1,7 @@
 ---
 name: Settled
 kind: effect
-status: approved
+status: implemented
 summary: "A blot left on its point for a full turn."
 ---
 
@@ -16,6 +16,6 @@ A [blot](blot.md) left on its point for a full turn.
 
 ## Notes
 
-The wording is approved (2026-12-21). The effects that use it are on ice: their
-exact rules, how they show in the game and their art will be decided together.
-Not in the game yet.
+The wording is approved (2026-12-21), and it is in the game with Beaver tail and Rabbit ragout.
+
+A checker is settled when it is a blot on the same point, unmoved, at the end of two of its own side's turns in a row: it lands, the enemy has one turn to hit it, and it settles at the end of its side's next turn. If it moves, is hit or has company at the end of its side's turn, the count starts over (2026-12-22).

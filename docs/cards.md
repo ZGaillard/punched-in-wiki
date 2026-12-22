@@ -105,11 +105,13 @@ In the game. Full rules on the [biome page](biomes/shark.md).
 
 ## The forest biome { #forest }
 
-!!! note "Texts approved, effects on ice"
-    The texts and their keywords are approved (2026-12-21). The effects' exact
-    rules, how they show in the game and their art will be decided together, so
-    these are not in the game and not ready to build. The bills are previews: no
-    dish art yet, and the game's default enemy colours.
+!!! note "Three built, the Bear's on ice"
+    The texts and their keywords are approved (2026-12-21). Beaver tail, Venison
+    steak and Rabbit ragout are in the game with placeholder art (2026-12-22);
+    their rules are on their keywords' pages. The Bear's three are not: their
+    exact rules, how they show in the game and their art will be decided
+    together. The bills are previews: no dish art yet, and the game's default
+    enemy colours.
 
 <div class="grid cards pi-cards" markdown>
 

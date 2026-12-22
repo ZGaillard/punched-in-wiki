@@ -29,6 +29,13 @@ The forest biome's new cast: **the Bear** replaces the Sloth as the boss, and
 **the Rabbit** replaces the Capybara; the Beaver and the Deer stay, with new
 effects. The sections further down describe the old cast.
 
+!!! note "The three minions' bills are built (2026-12-22)"
+    Beaver tail, Venison steak and Rabbit ragout are in the game with
+    placeholder art, so the "on ice" note above now applies only to the Bear's
+    three. Their rules are on the [Settled](../keywords/settled.md),
+    [Dam](../keywords/dam.md), [Escape](../keywords/escape.md) and
+    [Burrow](../keywords/burrow.md) pages.
+
 ## Overview
 
 - **Animals:** forest animals.
@@ -40,10 +47,16 @@ effects. The sections further down describe the old cast.
 
 Applies in every game of the biome.
 
-- At the start of the game, random empty points are blocked: **1 on day 1,
-  2 on day 2, 3 on day 3**. Neither side can use them.
-- **Counterplay:** instead of moving, spend a die to clear a blocked point at
-  exactly that distance from one of your checkers.
+- Each turn, **1** random empty point is blocked: neither side can land there.
+  It changes every turn, and it is always one point, on every day.
+- (Changed 2026-12-22: it used to block 1 / 2 / 3 points by day for the whole
+  game, and a die could be spent to clear one.)
+
+- The vines move at the start of each of your turns, so they stay for the enemy's
+  next turn. Never the same point twice in a row, never on a dam or a hidden
+  Rabbit, and they can't be cleared.
+- In the game since 2026-12-22, with placeholder art; stamped the first time in
+  each game.
 
 ## Boss: *The Sloth*
 
@@ -73,8 +86,7 @@ The slow, defensive, clumsy busboy.
 
 ### Placement rule
 
-Standard backgammon starting setup; Overgrowth blocks random empty points at
-the start.
+Standard backgammon starting setup.
 
 ### Behaviour / AI notes
 
@@ -90,6 +102,12 @@ Character page: [Beaver](../characters/beaver.md).
 Builds walls.
 
 ### Special checkers
+
+!!! note "Replaced (2026-12-22)"
+    In the game the Beaver has **3 / 4 / 5 Beaver tails** by day, numbers to
+    tune: when [settled](../keywords/settled.md), one builds a
+    [dam](../keywords/dam.md) on the next point, one dam per Beaver. Flood and
+    Gnaw, below, are the old design.
 
 Special checkers: **1 active** every day, plus **1 / 2 / 3 passive** by day
 (2 / 3 / 4 in total).
@@ -120,6 +138,11 @@ Defensive support.
 
 ### Special checkers
 
+!!! note "Replaced (2026-12-22)"
+    In the game the Rabbit takes the Capybara's place, with **3 / 4 / 5 Rabbit
+    ragouts** by day, numbers to tune: when [settled](../keywords/settled.md),
+    one [burrows](../keywords/burrow.md). Chill zone, below, is the old design.
+
 Special checkers: **1 / 2 / 3** by day.
 
 - **Chill zone:** enemy blots on the points on either side of a special
@@ -146,9 +169,11 @@ Runs away.
 
 Special checkers: **3 / 4 / 5** by day (an exception to the usual 2 / 3 / 4).
 
-- **Escape** (once per special checker per game): when hit, it rolls one
-  die and runs forward by that number instead of going to the bar. If it
-  would land on a blocked point or on your blot, it's caught anyway.
+- **Escape:** when hit, it rolls one die and runs forward by that number
+  instead of going to the bar. If it can't land there, it's caught anyway.
+- (Changed 2026-12-22, as built: it rolls every time it is hit, no longer once
+  per game, and landing on your blot hits it instead of getting it caught. See
+  [Escape](../keywords/escape.md).)
 
 ### Placement rule
 
@@ -166,9 +191,12 @@ shows up in regular game 2. Not reworked yet: see the note at the top.
 
 | Day | Beaver | Capybara | Deer | Boss game |
 |-----|--------|----------|------|-----------|
-| 1   | 2      | 1        | 3    | 6         |
-| 2   | 3      | 2        | 4    | 10        |
-| 3   | 4      | 3        | 5    | 15        |
+| 1   | 3      | 1        | 3    | 6         |
+| 2   | 4      | 2        | 4    | 10        |
+| 3   | 5      | 3        | 5    | 15        |
+
+(2026-12-22: the Beaver's column is its Beaver tails, as built. The Rabbit, in the
+Capybara's place, has 3 / 4 / 5 Rabbit ragouts.)
 
 ### Boss game
 

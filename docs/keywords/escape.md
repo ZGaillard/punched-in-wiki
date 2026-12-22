@@ -1,7 +1,7 @@
 ---
 name: Escape
 kind: effect
-status: approved
+status: implemented
 summary: "Rolls a die. If it can move that far, it does, instead of going to the bar."
 ---
 
@@ -15,6 +15,6 @@ Rolls a die. If it can move that far, it does, instead of going to the [bar](bar
 
 ## Notes
 
-The wording is approved (2026-12-21). The effects that use it are on ice: their
-exact rules, how they show in the game and their art will be decided together.
-Not in the game yet.
+The wording is approved (2026-12-21), and it is in the game with placeholder art.
+
+It rolls every time it is hit, with no limit per game. It moves ahead from the point it was hit on, may land on an enemy blot and hit it, and can't leave the board. The roll is never shown in advance, and a move that made it roll can't be undone (2026-12-22).
